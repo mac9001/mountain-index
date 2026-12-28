@@ -1,0 +1,3183 @@
+{
+  "generatedAt": "2026-12-28T16:34:45.612Z",
+  "counts": {
+    "ranges": 28,
+    "continents": 7,
+    "origins": 5,
+    "countries": 53,
+    "peaks": 116,
+    "crosslinks": 30
+  },
+  "continents": [
+    {
+      "id": "asia",
+      "name": "Asia",
+      "sort_order": 1,
+      "description": "Home to Earth's highest fold belts, including the Himalayas, Karakoram, Hindu Kush, Tian Shan, and Kunlun systems."
+    },
+    {
+      "id": "south-america",
+      "name": "South America",
+      "sort_order": 2,
+      "description": "Anchored by the Andes, the longest continental mountain range on Earth, plus Patagonian icefields and coastal massifs."
+    },
+    {
+      "id": "north-america",
+      "name": "North America",
+      "sort_order": 3,
+      "description": "Spanned by the Western Cordillera from Alaska to the Rockies, volcanic Cascades, fault-block Sierra Nevada, and ancient Appalachians."
+    },
+    {
+      "id": "europe",
+      "name": "Europe",
+      "sort_order": 4,
+      "description": "Defined by the Alpine-Carpathian arc, Pyrenees, Dolomites, and glaciated Scandinavian Mountains."
+    },
+    {
+      "id": "africa",
+      "name": "Africa",
+      "sort_order": 5,
+      "description": "Includes the fold-built Atlas Mountains, volcanic Ethiopian Highlands, escarpment Drakensberg, and block-faulted Rwenzori."
+    },
+    {
+      "id": "oceania",
+      "name": "Oceania",
+      "sort_order": 6,
+      "description": "Features the glaciated Southern Alps of New Zealand and Australia's ancient Great Dividing Range."
+    },
+    {
+      "id": "antarctica",
+      "name": "Antarctica",
+      "sort_order": 7,
+      "description": "Crossed by the Transantarctic Mountains dividing East and West Antarctica."
+    }
+  ],
+  "origins": [
+    {
+      "id": "fold",
+      "name": "Fold Mountains",
+      "sort_order": 1,
+      "description": "Formed where tectonic plates collide, crumpling and thrusting crustal rock upward over tens of millions of years."
+    },
+    {
+      "id": "volcanic",
+      "name": "Volcanic Arc & Rift",
+      "sort_order": 2,
+      "description": "Built primarily by subduction-zone magma or rift-related eruptions forming chains of stratovolcanoes and plateaus."
+    },
+    {
+      "id": "fault-block",
+      "name": "Fault-Block Mountains",
+      "sort_order": 3,
+      "description": "Raised along steep normal faults where crustal blocks tilt or uplift relative to neighboring valleys."
+    },
+    {
+      "id": "complex",
+      "name": "Complex / Polygenic",
+      "sort_order": 4,
+      "description": "Shaped by multiple overlapping tectonic regimes including collision, strike-slip faulting, and volcanism."
+    },
+    {
+      "id": "residual",
+      "name": "Residual / Ancient Highland",
+      "sort_order": 5,
+      "description": "Old eroded orogenic belts and escarpments whose original peaks have been worn down over hundreds of millions of years."
+    }
+  ],
+  "countries": [
+    {
+      "id": "af",
+      "name": "Afghanistan",
+      "iso2": "AF",
+      "continent_id": "asia"
+    },
+    {
+      "id": "dz",
+      "name": "Algeria",
+      "iso2": "DZ",
+      "continent_id": "africa"
+    },
+    {
+      "id": "ad",
+      "name": "Andorra",
+      "iso2": "AD",
+      "continent_id": "europe"
+    },
+    {
+      "id": "aq",
+      "name": "Antarctica",
+      "iso2": "AQ",
+      "continent_id": "antarctica"
+    },
+    {
+      "id": "ar",
+      "name": "Argentina",
+      "iso2": "AR",
+      "continent_id": "south-america"
+    },
+    {
+      "id": "au",
+      "name": "Australia",
+      "iso2": "AU",
+      "continent_id": "oceania"
+    },
+    {
+      "id": "at",
+      "name": "Austria",
+      "iso2": "AT",
+      "continent_id": "europe"
+    },
+    {
+      "id": "bt",
+      "name": "Bhutan",
+      "iso2": "BT",
+      "continent_id": "asia"
+    },
+    {
+      "id": "bo",
+      "name": "Bolivia",
+      "iso2": "BO",
+      "continent_id": "south-america"
+    },
+    {
+      "id": "ca",
+      "name": "Canada",
+      "iso2": "CA",
+      "continent_id": "north-america"
+    },
+    {
+      "id": "cl",
+      "name": "Chile",
+      "iso2": "CL",
+      "continent_id": "south-america"
+    },
+    {
+      "id": "cn",
+      "name": "China",
+      "iso2": "CN",
+      "continent_id": "asia"
+    },
+    {
+      "id": "co",
+      "name": "Colombia",
+      "iso2": "CO",
+      "continent_id": "south-america"
+    },
+    {
+      "id": "cz",
+      "name": "Czechia",
+      "iso2": "CZ",
+      "continent_id": "europe"
+    },
+    {
+      "id": "cd",
+      "name": "DR Congo",
+      "iso2": "CD",
+      "continent_id": "africa"
+    },
+    {
+      "id": "ec",
+      "name": "Ecuador",
+      "iso2": "EC",
+      "continent_id": "south-america"
+    },
+    {
+      "id": "er",
+      "name": "Eritrea",
+      "iso2": "ER",
+      "continent_id": "africa"
+    },
+    {
+      "id": "et",
+      "name": "Ethiopia",
+      "iso2": "ET",
+      "continent_id": "africa"
+    },
+    {
+      "id": "fi",
+      "name": "Finland",
+      "iso2": "FI",
+      "continent_id": "europe"
+    },
+    {
+      "id": "fr",
+      "name": "France",
+      "iso2": "FR",
+      "continent_id": "europe"
+    },
+    {
+      "id": "de",
+      "name": "Germany",
+      "iso2": "DE",
+      "continent_id": "europe"
+    },
+    {
+      "id": "hu",
+      "name": "Hungary",
+      "iso2": "HU",
+      "continent_id": "europe"
+    },
+    {
+      "id": "in",
+      "name": "India",
+      "iso2": "IN",
+      "continent_id": "asia"
+    },
+    {
+      "id": "it",
+      "name": "Italy",
+      "iso2": "IT",
+      "continent_id": "europe"
+    },
+    {
+      "id": "kz",
+      "name": "Kazakhstan",
+      "iso2": "KZ",
+      "continent_id": "asia"
+    },
+    {
+      "id": "kg",
+      "name": "Kyrgyzstan",
+      "iso2": "KG",
+      "continent_id": "asia"
+    },
+    {
+      "id": "ls",
+      "name": "Lesotho",
+      "iso2": "LS",
+      "continent_id": "africa"
+    },
+    {
+      "id": "li",
+      "name": "Liechtenstein",
+      "iso2": "LI",
+      "continent_id": "europe"
+    },
+    {
+      "id": "mc",
+      "name": "Monaco",
+      "iso2": "MC",
+      "continent_id": "europe"
+    },
+    {
+      "id": "mn",
+      "name": "Mongolia",
+      "iso2": "MN",
+      "continent_id": "asia"
+    },
+    {
+      "id": "ma",
+      "name": "Morocco",
+      "iso2": "MA",
+      "continent_id": "africa"
+    },
+    {
+      "id": "np",
+      "name": "Nepal",
+      "iso2": "NP",
+      "continent_id": "asia"
+    },
+    {
+      "id": "nz",
+      "name": "New Zealand",
+      "iso2": "NZ",
+      "continent_id": "oceania"
+    },
+    {
+      "id": "no",
+      "name": "Norway",
+      "iso2": "NO",
+      "continent_id": "europe"
+    },
+    {
+      "id": "pk",
+      "name": "Pakistan",
+      "iso2": "PK",
+      "continent_id": "asia"
+    },
+    {
+      "id": "pe",
+      "name": "Peru",
+      "iso2": "PE",
+      "continent_id": "south-america"
+    },
+    {
+      "id": "pl",
+      "name": "Poland",
+      "iso2": "PL",
+      "continent_id": "europe"
+    },
+    {
+      "id": "ro",
+      "name": "Romania",
+      "iso2": "RO",
+      "continent_id": "europe"
+    },
+    {
+      "id": "ru",
+      "name": "Russia",
+      "iso2": "RU",
+      "continent_id": "asia"
+    },
+    {
+      "id": "rs",
+      "name": "Serbia",
+      "iso2": "RS",
+      "continent_id": "europe"
+    },
+    {
+      "id": "sk",
+      "name": "Slovakia",
+      "iso2": "SK",
+      "continent_id": "europe"
+    },
+    {
+      "id": "si",
+      "name": "Slovenia",
+      "iso2": "SI",
+      "continent_id": "europe"
+    },
+    {
+      "id": "za",
+      "name": "South Africa",
+      "iso2": "ZA",
+      "continent_id": "africa"
+    },
+    {
+      "id": "es",
+      "name": "Spain",
+      "iso2": "ES",
+      "continent_id": "europe"
+    },
+    {
+      "id": "se",
+      "name": "Sweden",
+      "iso2": "SE",
+      "continent_id": "europe"
+    },
+    {
+      "id": "ch",
+      "name": "Switzerland",
+      "iso2": "CH",
+      "continent_id": "europe"
+    },
+    {
+      "id": "tj",
+      "name": "Tajikistan",
+      "iso2": "TJ",
+      "continent_id": "asia"
+    },
+    {
+      "id": "tn",
+      "name": "Tunisia",
+      "iso2": "TN",
+      "continent_id": "africa"
+    },
+    {
+      "id": "ug",
+      "name": "Uganda",
+      "iso2": "UG",
+      "continent_id": "africa"
+    },
+    {
+      "id": "ua",
+      "name": "Ukraine",
+      "iso2": "UA",
+      "continent_id": "europe"
+    },
+    {
+      "id": "us",
+      "name": "United States",
+      "iso2": "US",
+      "continent_id": "north-america"
+    },
+    {
+      "id": "uz",
+      "name": "Uzbekistan",
+      "iso2": "UZ",
+      "continent_id": "asia"
+    },
+    {
+      "id": "ve",
+      "name": "Venezuela",
+      "iso2": "VE",
+      "continent_id": "south-america"
+    }
+  ],
+  "ranges": [
+    {
+      "rank": 1,
+      "id": "himalayas",
+      "name": "Himalayas",
+      "continent_id": "asia",
+      "origin_id": "fold",
+      "parent_system": "Alpine–Himalayan Belt",
+      "length_km": 2400,
+      "max_width_km": 350,
+      "highest_peak_name": "Mount Everest",
+      "highest_peak_m": 8849,
+      "lat": 27.9881,
+      "lon": 86.925,
+      "bbox_w": 72.5,
+      "bbox_s": 26.5,
+      "bbox_e": 97.5,
+      "bbox_n": 35.5,
+      "age_display": "~50 Ma (Eocene–present)",
+      "summary": "Earth's highest mountain range, forming a vast arc across South Asia separating the Indo-Gangetic Plain from the Tibetan Plateau.",
+      "geology_note": "Uplifted by the ongoing collision of the Indian and Eurasian tectonic plates; marine Tethys limestone crowns the summit of Mount Everest.",
+      "wikipedia_slug": "Himalayas",
+      "elevation_rank": 1,
+      "length_rank": 9,
+      "countries": [
+        {
+          "id": "np",
+          "name": "Nepal",
+          "iso2": "NP"
+        },
+        {
+          "id": "cn",
+          "name": "China",
+          "iso2": "CN"
+        },
+        {
+          "id": "in",
+          "name": "India",
+          "iso2": "IN"
+        },
+        {
+          "id": "bt",
+          "name": "Bhutan",
+          "iso2": "BT"
+        },
+        {
+          "id": "pk",
+          "name": "Pakistan",
+          "iso2": "PK"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Mount Everest",
+          "elevation_m": 8849,
+          "prominence_m": 8849,
+          "lat": 27.9881,
+          "lon": 86.925,
+          "country_id": "np",
+          "country_name": "Nepal",
+          "is_volcano": false,
+          "first_ascent_year": 1953
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Kangchenjunga",
+          "elevation_m": 8586,
+          "prominence_m": 3922,
+          "lat": 27.7025,
+          "lon": 88.1475,
+          "country_id": "np",
+          "country_name": "Nepal",
+          "is_volcano": false,
+          "first_ascent_year": 1955
+        },
+        {
+          "rank_in_range": 3,
+          "name": "Lhotse",
+          "elevation_m": 8516,
+          "prominence_m": 610,
+          "lat": 27.9617,
+          "lon": 86.9333,
+          "country_id": "np",
+          "country_name": "Nepal",
+          "is_volcano": false,
+          "first_ascent_year": 1956
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Makalu",
+          "elevation_m": 8485,
+          "prominence_m": 2378,
+          "lat": 27.8897,
+          "lon": 87.0889,
+          "country_id": "np",
+          "country_name": "Nepal",
+          "is_volcano": false,
+          "first_ascent_year": 1955
+        },
+        {
+          "rank_in_range": 5,
+          "name": "Cho Oyu",
+          "elevation_m": 8188,
+          "prominence_m": 2340,
+          "lat": 28.0942,
+          "lon": 86.6608,
+          "country_id": "np",
+          "country_name": "Nepal",
+          "is_volcano": false,
+          "first_ascent_year": 1954
+        }
+      ],
+      "crosslinks": [
+        {
+          "target_site": "landmark",
+          "target_slug": "mount-everest-sagarmatha-chomolungma",
+          "target_name": "Mount Everest (Sagarmatha / Chomolungma)",
+          "relation_note": "Earth's highest peak above sea level inside the central Himalayas."
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "id": "karakoram",
+      "name": "Karakoram",
+      "continent_id": "asia",
+      "origin_id": "fold",
+      "parent_system": "Alpine–Himalayan Belt",
+      "length_km": 500,
+      "max_width_km": 240,
+      "highest_peak_name": "K2",
+      "highest_peak_m": 8611,
+      "lat": 35.88,
+      "lon": 76.5151,
+      "bbox_w": 74.2,
+      "bbox_s": 34.8,
+      "bbox_e": 78.5,
+      "bbox_n": 37.2,
+      "age_display": "~50 Ma (Cenozoic)",
+      "summary": "The most heavily glaciated range outside the polar regions, home to four eight-thousanders led by K2.",
+      "geology_note": "Formed along the northern edge of the India–Eurasia collision zone, exposing high-grade metamorphic gneiss and granite batholiths.",
+      "wikipedia_slug": "Karakoram",
+      "elevation_rank": 2,
+      "length_rank": 23,
+      "countries": [
+        {
+          "id": "pk",
+          "name": "Pakistan",
+          "iso2": "PK"
+        },
+        {
+          "id": "cn",
+          "name": "China",
+          "iso2": "CN"
+        },
+        {
+          "id": "in",
+          "name": "India",
+          "iso2": "IN"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "K2",
+          "elevation_m": 8611,
+          "prominence_m": 4020,
+          "lat": 35.88,
+          "lon": 76.5151,
+          "country_id": "pk",
+          "country_name": "Pakistan",
+          "is_volcano": false,
+          "first_ascent_year": 1954
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Gasherbrum I",
+          "elevation_m": 8080,
+          "prominence_m": 2155,
+          "lat": 35.7244,
+          "lon": 76.6961,
+          "country_id": "pk",
+          "country_name": "Pakistan",
+          "is_volcano": false,
+          "first_ascent_year": 1958
+        },
+        {
+          "rank_in_range": 3,
+          "name": "Broad Peak",
+          "elevation_m": 8051,
+          "prominence_m": 1701,
+          "lat": 35.8117,
+          "lon": 76.565,
+          "country_id": "pk",
+          "country_name": "Pakistan",
+          "is_volcano": false,
+          "first_ascent_year": 1957
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Gasherbrum II",
+          "elevation_m": 8035,
+          "prominence_m": 1524,
+          "lat": 35.7583,
+          "lon": 76.6533,
+          "country_id": "pk",
+          "country_name": "Pakistan",
+          "is_volcano": false,
+          "first_ascent_year": 1956
+        }
+      ],
+      "crosslinks": []
+    },
+    {
+      "rank": 3,
+      "id": "andes",
+      "name": "Andes",
+      "continent_id": "south-america",
+      "origin_id": "fold",
+      "parent_system": "American Cordillera",
+      "length_km": 7000,
+      "max_width_km": 500,
+      "highest_peak_name": "Aconcagua",
+      "highest_peak_m": 6961,
+      "lat": -32.6532,
+      "lon": -70.0109,
+      "bbox_w": -78.5,
+      "bbox_s": -55,
+      "bbox_e": -64,
+      "bbox_n": 11,
+      "age_display": "~100 Ma (Cretaceous–present)",
+      "summary": "The longest continental mountain range on Earth, tracing the entire western edge of South America across seven countries.",
+      "geology_note": "Driven by subduction of the Nazca and Antarctic plates beneath South America, combining crustal folding with active volcanic belts.",
+      "wikipedia_slug": "Andes",
+      "elevation_rank": 6,
+      "length_rank": 1,
+      "countries": [
+        {
+          "id": "ar",
+          "name": "Argentina",
+          "iso2": "AR"
+        },
+        {
+          "id": "cl",
+          "name": "Chile",
+          "iso2": "CL"
+        },
+        {
+          "id": "pe",
+          "name": "Peru",
+          "iso2": "PE"
+        },
+        {
+          "id": "bo",
+          "name": "Bolivia",
+          "iso2": "BO"
+        },
+        {
+          "id": "ec",
+          "name": "Ecuador",
+          "iso2": "EC"
+        },
+        {
+          "id": "co",
+          "name": "Colombia",
+          "iso2": "CO"
+        },
+        {
+          "id": "ve",
+          "name": "Venezuela",
+          "iso2": "VE"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Aconcagua",
+          "elevation_m": 6961,
+          "prominence_m": 6961,
+          "lat": -32.6532,
+          "lon": -70.0109,
+          "country_id": "ar",
+          "country_name": "Argentina",
+          "is_volcano": false,
+          "first_ascent_year": 1897
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Ojos del Salado",
+          "elevation_m": 6893,
+          "prominence_m": 3688,
+          "lat": -27.1097,
+          "lon": -68.5414,
+          "country_id": "cl",
+          "country_name": "Chile",
+          "is_volcano": true,
+          "first_ascent_year": 1937
+        },
+        {
+          "rank_in_range": 3,
+          "name": "Huascarán",
+          "elevation_m": 6768,
+          "prominence_m": 2776,
+          "lat": -9.1225,
+          "lon": -77.6042,
+          "country_id": "pe",
+          "country_name": "Peru",
+          "is_volcano": false,
+          "first_ascent_year": 1932
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Llullaillaco",
+          "elevation_m": 6739,
+          "prominence_m": 2344,
+          "lat": -24.72,
+          "lon": -68.5367,
+          "country_id": "ar",
+          "country_name": "Argentina",
+          "is_volcano": true,
+          "first_ascent_year": 1952
+        },
+        {
+          "rank_in_range": 5,
+          "name": "Cotopaxi",
+          "elevation_m": 5897,
+          "prominence_m": 2403,
+          "lat": -0.6838,
+          "lon": -78.4372,
+          "country_id": "ec",
+          "country_name": "Ecuador",
+          "is_volcano": true,
+          "first_ascent_year": 1872
+        }
+      ],
+      "crosslinks": [
+        {
+          "target_site": "landmark",
+          "target_slug": "machu-picchu",
+          "target_name": "Machu Picchu",
+          "relation_note": "15th-century Inca citadel perched high in the Peruvian Andes."
+        },
+        {
+          "target_site": "volcano",
+          "target_slug": "chimborazo",
+          "target_name": "Chimborazo",
+          "relation_note": "Point on Earth's surface farthest from the planet's center."
+        },
+        {
+          "target_site": "volcano",
+          "target_slug": "cotopaxi",
+          "target_name": "Cotopaxi",
+          "relation_note": "Glacier-capped Ecuadorian stratovolcano in the northern Andes."
+        },
+        {
+          "target_site": "volcano",
+          "target_slug": "ojos-del-salado",
+          "target_name": "Ojos del Salado",
+          "relation_note": "Highest active volcano on Earth, rising on the Chile–Argentina border."
+        },
+        {
+          "target_site": "waterfall",
+          "target_slug": "gocta-cataracts-pe",
+          "target_name": "Gocta Cataracts",
+          "relation_note": "771 m cloud-forest cataract in the Peruvian Andes."
+        },
+        {
+          "target_site": "waterfall",
+          "target_slug": "yumbilla-falls-pe",
+          "target_name": "Yumbilla Falls",
+          "relation_note": "Towering multi-tiered waterfall in Peru's Amazonas region."
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "id": "alaska-range",
+      "name": "Alaska Range",
+      "continent_id": "north-america",
+      "origin_id": "complex",
+      "parent_system": "American Cordillera",
+      "length_km": 650,
+      "max_width_km": 150,
+      "highest_peak_name": "Denali",
+      "highest_peak_m": 6190,
+      "lat": 63.0692,
+      "lon": -151.007,
+      "bbox_w": -155.5,
+      "bbox_s": 61,
+      "bbox_e": -142,
+      "bbox_n": 64.2,
+      "age_display": "~65 Ma (Cenozoic)",
+      "summary": "A sweeping subarctic arc in south-central Alaska containing Denali, the highest peak in North America.",
+      "geology_note": "Uplifted along the curved Denali Fault system where Pacific lithosphere converges obliquely against North America.",
+      "wikipedia_slug": "Alaska_Range",
+      "elevation_rank": 7,
+      "length_rank": 21,
+      "countries": [
+        {
+          "id": "us",
+          "name": "United States",
+          "iso2": "US"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Denali",
+          "elevation_m": 6190,
+          "prominence_m": 6144,
+          "lat": 63.0692,
+          "lon": -151.007,
+          "country_id": "us",
+          "country_name": "United States",
+          "is_volcano": false,
+          "first_ascent_year": 1913
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Mount Foraker",
+          "elevation_m": 5304,
+          "prominence_m": 2210,
+          "lat": 62.9604,
+          "lon": -151.3997,
+          "country_id": "us",
+          "country_name": "United States",
+          "is_volcano": false,
+          "first_ascent_year": 1934
+        },
+        {
+          "rank_in_range": 3,
+          "name": "Mount Hunter",
+          "elevation_m": 4442,
+          "prominence_m": 1415,
+          "lat": 62.9504,
+          "lon": -151.0915,
+          "country_id": "us",
+          "country_name": "United States",
+          "is_volcano": false,
+          "first_ascent_year": 1954
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Mount Hayes",
+          "elevation_m": 4216,
+          "prominence_m": 3507,
+          "lat": 63.6203,
+          "lon": -146.7178,
+          "country_id": "us",
+          "country_name": "United States",
+          "is_volcano": false,
+          "first_ascent_year": 1941
+        }
+      ],
+      "crosslinks": [
+        {
+          "target_site": "volcano",
+          "target_slug": "mount-redoubt",
+          "target_name": "Mount Redoubt",
+          "relation_note": "Active stratovolcano in Alaska's southern volcanic extension."
+        },
+        {
+          "target_site": "volcano",
+          "target_slug": "novarupta",
+          "target_name": "Novarupta",
+          "relation_note": "Source of the largest volcanic eruption of the 20th century (1912)."
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "id": "alps",
+      "name": "Alps",
+      "continent_id": "europe",
+      "origin_id": "fold",
+      "parent_system": "Alpine–Himalayan Belt",
+      "length_km": 1200,
+      "max_width_km": 250,
+      "highest_peak_name": "Mont Blanc",
+      "highest_peak_m": 4806,
+      "lat": 45.8326,
+      "lon": 6.8652,
+      "bbox_w": 5,
+      "bbox_s": 43.8,
+      "bbox_e": 16.8,
+      "bbox_n": 48,
+      "age_display": "~65–30 Ma (Alpine orogeny)",
+      "summary": "Europe's iconic crescent-shaped alpine barrier stretching from the Mediterranean coast of France to Austria and Slovenia.",
+      "geology_note": "Built from thrust sheets (nappes) pushed northward during the collision of the African (Adriatic) and European plates.",
+      "wikipedia_slug": "Alps",
+      "elevation_rank": 10,
+      "length_rank": 17,
+      "countries": [
+        {
+          "id": "fr",
+          "name": "France",
+          "iso2": "FR"
+        },
+        {
+          "id": "ch",
+          "name": "Switzerland",
+          "iso2": "CH"
+        },
+        {
+          "id": "it",
+          "name": "Italy",
+          "iso2": "IT"
+        },
+        {
+          "id": "at",
+          "name": "Austria",
+          "iso2": "AT"
+        },
+        {
+          "id": "de",
+          "name": "Germany",
+          "iso2": "DE"
+        },
+        {
+          "id": "si",
+          "name": "Slovenia",
+          "iso2": "SI"
+        },
+        {
+          "id": "li",
+          "name": "Liechtenstein",
+          "iso2": "LI"
+        },
+        {
+          "id": "mc",
+          "name": "Monaco",
+          "iso2": "MC"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Mont Blanc",
+          "elevation_m": 4806,
+          "prominence_m": 4695,
+          "lat": 45.8326,
+          "lon": 6.8652,
+          "country_id": "fr",
+          "country_name": "France",
+          "is_volcano": false,
+          "first_ascent_year": 1786
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Monte Rosa (Dufourspitze)",
+          "elevation_m": 4634,
+          "prominence_m": 2165,
+          "lat": 45.9367,
+          "lon": 7.8669,
+          "country_id": "ch",
+          "country_name": "Switzerland",
+          "is_volcano": false,
+          "first_ascent_year": 1855
+        },
+        {
+          "rank_in_range": 3,
+          "name": "Dom",
+          "elevation_m": 4545,
+          "prominence_m": 1046,
+          "lat": 46.0942,
+          "lon": 7.8586,
+          "country_id": "ch",
+          "country_name": "Switzerland",
+          "is_volcano": false,
+          "first_ascent_year": 1858
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Matterhorn",
+          "elevation_m": 4478,
+          "prominence_m": 1040,
+          "lat": 45.9766,
+          "lon": 7.6586,
+          "country_id": "ch",
+          "country_name": "Switzerland",
+          "is_volcano": false,
+          "first_ascent_year": 1865
+        },
+        {
+          "rank_in_range": 5,
+          "name": "Jungfrau",
+          "elevation_m": 4158,
+          "prominence_m": 687,
+          "lat": 46.5475,
+          "lon": 7.9625,
+          "country_id": "ch",
+          "country_name": "Switzerland",
+          "is_volcano": false,
+          "first_ascent_year": 1811
+        }
+      ],
+      "crosslinks": [
+        {
+          "target_site": "landmark",
+          "target_slug": "jungfraujoch",
+          "target_name": "Jungfraujoch",
+          "relation_note": "High alpine saddle in the Bernese Alps."
+        },
+        {
+          "target_site": "landmark",
+          "target_slug": "matterhorn",
+          "target_name": "Matterhorn",
+          "relation_note": "Iconic pyramidal horn peak in the Pennine Alps."
+        },
+        {
+          "target_site": "landmark",
+          "target_slug": "mont-blanc-aiguille-du-midi",
+          "target_name": "Mont Blanc (Aiguille du Midi)",
+          "relation_note": "Highest summit of the Alps on the French–Italian border."
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "id": "rocky-mountains",
+      "name": "Rocky Mountains",
+      "continent_id": "north-america",
+      "origin_id": "fold",
+      "parent_system": "American Cordillera",
+      "length_km": 4800,
+      "max_width_km": 480,
+      "highest_peak_name": "Mount Elbert",
+      "highest_peak_m": 4401,
+      "lat": 39.1178,
+      "lon": -106.4454,
+      "bbox_w": -128,
+      "bbox_s": 35.5,
+      "bbox_e": -104.5,
+      "bbox_n": 60,
+      "age_display": "~80–55 Ma (Laramide orogeny)",
+      "summary": "The backbone of western North America, extending from northern British Columbia to New Mexico across the Continental Divide.",
+      "geology_note": "Raised far inland during the flat-slab Laramide orogeny, exposing Precambrian crystalline cores flanked by Paleozoic sediments.",
+      "wikipedia_slug": "Rocky_Mountains",
+      "elevation_rank": 15,
+      "length_rank": 2,
+      "countries": [
+        {
+          "id": "us",
+          "name": "United States",
+          "iso2": "US"
+        },
+        {
+          "id": "ca",
+          "name": "Canada",
+          "iso2": "CA"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Mount Elbert",
+          "elevation_m": 4401,
+          "prominence_m": 2772,
+          "lat": 39.1178,
+          "lon": -106.4454,
+          "country_id": "us",
+          "country_name": "United States",
+          "is_volcano": false,
+          "first_ascent_year": 1874
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Mount Massive",
+          "elevation_m": 4398,
+          "prominence_m": 592,
+          "lat": 39.1875,
+          "lon": -106.4757,
+          "country_id": "us",
+          "country_name": "United States",
+          "is_volcano": false,
+          "first_ascent_year": 1873
+        },
+        {
+          "rank_in_range": 3,
+          "name": "Mount Robson",
+          "elevation_m": 3954,
+          "prominence_m": 2829,
+          "lat": 53.1105,
+          "lon": -119.1566,
+          "country_id": "ca",
+          "country_name": "Canada",
+          "is_volcano": false,
+          "first_ascent_year": 1913
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Grand Teton",
+          "elevation_m": 4199,
+          "prominence_m": 1995,
+          "lat": 43.7412,
+          "lon": -110.8024,
+          "country_id": "us",
+          "country_name": "United States",
+          "is_volcano": false,
+          "first_ascent_year": 1898
+        },
+        {
+          "rank_in_range": 5,
+          "name": "Longs Peak",
+          "elevation_m": 4346,
+          "prominence_m": 896,
+          "lat": 40.255,
+          "lon": -105.6151,
+          "country_id": "us",
+          "country_name": "United States",
+          "is_volcano": false,
+          "first_ascent_year": 1868
+        }
+      ],
+      "crosslinks": [
+        {
+          "target_site": "landmark",
+          "target_slug": "banff-lake-louise-moraine-lake",
+          "target_name": "Banff Lake Louise & Moraine Lake",
+          "relation_note": "Glacial lakes inside the Canadian Rockies."
+        },
+        {
+          "target_site": "landmark",
+          "target_slug": "grand-teton-teton-range",
+          "target_name": "Grand Teton (Teton Range)",
+          "relation_note": "Dramatic fault-block front range of the Wyoming Rockies."
+        },
+        {
+          "target_site": "volcano",
+          "target_slug": "yellowstone-volcano",
+          "target_name": "Yellowstone Caldera",
+          "relation_note": "Supervolcano caldera spanning the northern Rocky Mountain region."
+        },
+        {
+          "target_site": "waterfall",
+          "target_slug": "takakkaw-falls-bc",
+          "target_name": "Takakkaw Falls",
+          "relation_note": "Towering Canadian Rockies waterfall in Yoho National Park."
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "id": "hindu-kush",
+      "name": "Hindu Kush",
+      "continent_id": "asia",
+      "origin_id": "fold",
+      "parent_system": "Alpine–Himalayan Belt",
+      "length_km": 800,
+      "max_width_km": 240,
+      "highest_peak_name": "Tirich Mir",
+      "highest_peak_m": 7708,
+      "lat": 36.2569,
+      "lon": 71.8428,
+      "bbox_w": 67.5,
+      "bbox_s": 33.5,
+      "bbox_e": 74.5,
+      "bbox_n": 37.4,
+      "age_display": "~50 Ma (Cenozoic)",
+      "summary": "High glaciated mountain barrier extending from northern Pakistan across Afghanistan toward Central Asia.",
+      "geology_note": "Complex suture zone of accreted island-arc and continental terranes crushed by the northward push of India.",
+      "wikipedia_slug": "Hindu_Kush",
+      "elevation_rank": 3,
+      "length_rank": 20,
+      "countries": [
+        {
+          "id": "af",
+          "name": "Afghanistan",
+          "iso2": "AF"
+        },
+        {
+          "id": "pk",
+          "name": "Pakistan",
+          "iso2": "PK"
+        },
+        {
+          "id": "tj",
+          "name": "Tajikistan",
+          "iso2": "TJ"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Tirich Mir",
+          "elevation_m": 7708,
+          "prominence_m": 3910,
+          "lat": 36.2569,
+          "lon": 71.8428,
+          "country_id": "pk",
+          "country_name": "Pakistan",
+          "is_volcano": false,
+          "first_ascent_year": 1950
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Noshaq",
+          "elevation_m": 7492,
+          "prominence_m": 2024,
+          "lat": 36.4322,
+          "lon": 71.8294,
+          "country_id": "af",
+          "country_name": "Afghanistan",
+          "is_volcano": false,
+          "first_ascent_year": 1960
+        },
+        {
+          "rank_in_range": 3,
+          "name": "Istor-o-Nal",
+          "elevation_m": 7403,
+          "prominence_m": 1043,
+          "lat": 36.3822,
+          "lon": 71.8944,
+          "country_id": "pk",
+          "country_name": "Pakistan",
+          "is_volcano": false,
+          "first_ascent_year": 1955
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Saraghrar",
+          "elevation_m": 7340,
+          "prominence_m": 1979,
+          "lat": 36.5486,
+          "lon": 72.1153,
+          "country_id": "pk",
+          "country_name": "Pakistan",
+          "is_volcano": false,
+          "first_ascent_year": 1959
+        }
+      ],
+      "crosslinks": []
+    },
+    {
+      "rank": 8,
+      "id": "tian-shan",
+      "name": "Tian Shan",
+      "continent_id": "asia",
+      "origin_id": "fault-block",
+      "parent_system": "Central Asian Orogenic Belt",
+      "length_km": 2500,
+      "max_width_km": 400,
+      "highest_peak_name": "Jengish Chokusu",
+      "highest_peak_m": 7439,
+      "lat": 42.035,
+      "lon": 80.1292,
+      "bbox_w": 69,
+      "bbox_s": 39.5,
+      "bbox_e": 94,
+      "bbox_n": 45,
+      "age_display": "~300 Ma (re-uplifted ~20 Ma)",
+      "summary": "Massive 'Celestial Mountains' bordering the Taklamakan Desert across Kyrgyzstan, Kazakhstan, Uzbekistan, and China.",
+      "geology_note": "Originally a Paleozoic orogen dramatically reactivated as a fault-bounded intracontinental range by distant India–Eurasia stress.",
+      "wikipedia_slug": "Tian_Shan",
+      "elevation_rank": 4,
+      "length_rank": 6,
+      "countries": [
+        {
+          "id": "kg",
+          "name": "Kyrgyzstan",
+          "iso2": "KG"
+        },
+        {
+          "id": "kz",
+          "name": "Kazakhstan",
+          "iso2": "KZ"
+        },
+        {
+          "id": "cn",
+          "name": "China",
+          "iso2": "CN"
+        },
+        {
+          "id": "uz",
+          "name": "Uzbekistan",
+          "iso2": "UZ"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Jengish Chokusu",
+          "elevation_m": 7439,
+          "prominence_m": 4148,
+          "lat": 42.035,
+          "lon": 80.1292,
+          "country_id": "kg",
+          "country_name": "Kyrgyzstan",
+          "is_volcano": false,
+          "first_ascent_year": 1956
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Khan Tengri",
+          "elevation_m": 7010,
+          "prominence_m": 1685,
+          "lat": 42.2108,
+          "lon": 80.1753,
+          "country_id": "kz",
+          "country_name": "Kazakhstan",
+          "is_volcano": false,
+          "first_ascent_year": 1931
+        },
+        {
+          "rank_in_range": 3,
+          "name": "Tomur Peak",
+          "elevation_m": 7439,
+          "prominence_m": 4148,
+          "lat": 42.035,
+          "lon": 80.1292,
+          "country_id": "cn",
+          "country_name": "China",
+          "is_volcano": false,
+          "first_ascent_year": 1977
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Pik Talgar",
+          "elevation_m": 4979,
+          "prominence_m": 1796,
+          "lat": 43.1181,
+          "lon": 77.3408,
+          "country_id": "kz",
+          "country_name": "Kazakhstan",
+          "is_volcano": false,
+          "first_ascent_year": 1935
+        }
+      ],
+      "crosslinks": []
+    },
+    {
+      "rank": 9,
+      "id": "kunlun-mountains",
+      "name": "Kunlun Mountains",
+      "continent_id": "asia",
+      "origin_id": "fold",
+      "parent_system": "Tibetan–Himalayan System",
+      "length_km": 3000,
+      "max_width_km": 200,
+      "highest_peak_name": "Liushi Shan",
+      "highest_peak_m": 7167,
+      "lat": 35.3156,
+      "lon": 80.9167,
+      "bbox_w": 74,
+      "bbox_s": 34.5,
+      "bbox_e": 102,
+      "bbox_n": 38,
+      "age_display": "~200 Ma (Mesozoic–Cenozoic)",
+      "summary": "One of Asia's longest mountain chains forming the northern rim of the Tibetan Plateau.",
+      "geology_note": "Formed during successive terrane collisions along the Kunlun Fault and uplifted alongside the modern Tibetan Plateau.",
+      "wikipedia_slug": "Kunlun_Mountains",
+      "elevation_rank": 5,
+      "length_rank": 5,
+      "countries": [
+        {
+          "id": "cn",
+          "name": "China",
+          "iso2": "CN"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Liushi Shan",
+          "elevation_m": 7167,
+          "prominence_m": 1946,
+          "lat": 35.3156,
+          "lon": 80.9167,
+          "country_id": "cn",
+          "country_name": "China",
+          "is_volcano": false,
+          "first_ascent_year": 1986
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Ulugh Muztagh",
+          "elevation_m": 6973,
+          "prominence_m": 1943,
+          "lat": 36.4133,
+          "lon": 87.3836,
+          "country_id": "cn",
+          "country_name": "China",
+          "is_volcano": false,
+          "first_ascent_year": 1985
+        },
+        {
+          "rank_in_range": 3,
+          "name": "Bukadaban Feng",
+          "elevation_m": 6860,
+          "prominence_m": 1922,
+          "lat": 36.0233,
+          "lon": 90.9153,
+          "country_id": "cn",
+          "country_name": "China",
+          "is_volcano": false,
+          "first_ascent_year": 1989
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Yuzhu Peak",
+          "elevation_m": 6178,
+          "prominence_m": 1080,
+          "lat": 35.6472,
+          "lon": 94.2256,
+          "country_id": "cn",
+          "country_name": "China",
+          "is_volcano": false,
+          "first_ascent_year": 1983
+        }
+      ],
+      "crosslinks": []
+    },
+    {
+      "rank": 10,
+      "id": "sierra-nevada-de-santa-marta",
+      "name": "Sierra Nevada de Santa Marta",
+      "continent_id": "south-america",
+      "origin_id": "complex",
+      "parent_system": "Caribbean–Andean Margin",
+      "length_km": 150,
+      "max_width_km": 120,
+      "highest_peak_name": "Pico Cristóbal Colón",
+      "highest_peak_m": 5730,
+      "lat": 10.8386,
+      "lon": -73.6869,
+      "bbox_w": -74.3,
+      "bbox_s": 10.4,
+      "bbox_e": -72.9,
+      "bbox_n": 11.3,
+      "age_display": "~65 Ma (Cenozoic)",
+      "summary": "The world's highest coastal mountain range, rising dramatically from Caribbean beaches to glaciated summits within 42 km.",
+      "geology_note": "An isolated triangular crystalline block uplifted along major strike-slip and reverse faults north of the main Andes.",
+      "wikipedia_slug": "Sierra_Nevada_de_Santa_Marta",
+      "elevation_rank": 8,
+      "length_rank": 26,
+      "countries": [
+        {
+          "id": "co",
+          "name": "Colombia",
+          "iso2": "CO"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Pico Cristóbal Colón",
+          "elevation_m": 5730,
+          "prominence_m": 5509,
+          "lat": 10.8386,
+          "lon": -73.6869,
+          "country_id": "co",
+          "country_name": "Colombia",
+          "is_volcano": false,
+          "first_ascent_year": 1939
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Pico Simón Bolívar",
+          "elevation_m": 5730,
+          "prominence_m": 100,
+          "lat": 10.838,
+          "lon": -73.6942,
+          "country_id": "co",
+          "country_name": "Colombia",
+          "is_volcano": false,
+          "first_ascent_year": 1939
+        },
+        {
+          "rank_in_range": 3,
+          "name": "Pico Ojeda",
+          "elevation_m": 5490,
+          "prominence_m": 410,
+          "lat": 10.822,
+          "lon": -73.619,
+          "country_id": "co",
+          "country_name": "Colombia",
+          "is_volcano": false,
+          "first_ascent_year": 1943
+        }
+      ],
+      "crosslinks": []
+    },
+    {
+      "rank": 11,
+      "id": "rwenzori-mountains",
+      "name": "Rwenzori Mountains",
+      "continent_id": "africa",
+      "origin_id": "fault-block",
+      "parent_system": "East African Rift",
+      "length_km": 120,
+      "max_width_km": 65,
+      "highest_peak_name": "Mount Stanley",
+      "highest_peak_m": 5109,
+      "lat": 0.3858,
+      "lon": 29.8722,
+      "bbox_w": 29.6,
+      "bbox_s": -0.1,
+      "bbox_e": 30.3,
+      "bbox_n": 0.9,
+      "age_display": "~3 Ma (Pliocene–present)",
+      "summary": "Equatorial 'Mountains of the Moon' between Uganda and DR Congo hosting some of Africa's rarest alpine glaciers.",
+      "geology_note": "A classic horst block of Precambrian gneiss uplifted rapidly along flanking faults of the Western Rift Valley.",
+      "wikipedia_slug": "Rwenzori_Mountains",
+      "elevation_rank": 9,
+      "length_rank": 28,
+      "countries": [
+        {
+          "id": "ug",
+          "name": "Uganda",
+          "iso2": "UG"
+        },
+        {
+          "id": "cd",
+          "name": "DR Congo",
+          "iso2": "CD"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Mount Stanley",
+          "elevation_m": 5109,
+          "prominence_m": 3951,
+          "lat": 0.3858,
+          "lon": 29.8722,
+          "country_id": "ug",
+          "country_name": "Uganda",
+          "is_volcano": false,
+          "first_ascent_year": 1906
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Mount Speke",
+          "elevation_m": 4890,
+          "prominence_m": 720,
+          "lat": 0.4083,
+          "lon": 29.8919,
+          "country_id": "ug",
+          "country_name": "Uganda",
+          "is_volcano": false,
+          "first_ascent_year": 1906
+        },
+        {
+          "rank_in_range": 3,
+          "name": "Mount Baker",
+          "elevation_m": 4844,
+          "prominence_m": 507,
+          "lat": 0.3653,
+          "lon": 29.8925,
+          "country_id": "ug",
+          "country_name": "Uganda",
+          "is_volcano": false,
+          "first_ascent_year": 1906
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Mount Emin",
+          "elevation_m": 4798,
+          "prominence_m": 490,
+          "lat": 0.4567,
+          "lon": 29.9,
+          "country_id": "cd",
+          "country_name": "DR Congo",
+          "is_volcano": false,
+          "first_ascent_year": 1906
+        }
+      ],
+      "crosslinks": []
+    },
+    {
+      "rank": 12,
+      "id": "ethiopian-highlands",
+      "name": "Ethiopian Highlands",
+      "continent_id": "africa",
+      "origin_id": "volcanic",
+      "parent_system": "East African Rift",
+      "length_km": 1500,
+      "max_width_km": 800,
+      "highest_peak_name": "Ras Dashen",
+      "highest_peak_m": 4550,
+      "lat": 13.237,
+      "lon": 38.3725,
+      "bbox_w": 35,
+      "bbox_s": 6,
+      "bbox_e": 42.5,
+      "bbox_n": 15.5,
+      "age_display": "~30 Ma (Oligocene flood basalts)",
+      "summary": "Vast elevated plateau often called the 'Roof of Africa', split by the Main Ethiopian Rift and sculpted by deep gorges.",
+      "geology_note": "Built by thick stacks of flood basalts erupted from the Afar mantle plume, later incised by the Blue Nile and Tekezé rivers.",
+      "wikipedia_slug": "Ethiopian_Highlands",
+      "elevation_rank": 11,
+      "length_rank": 15,
+      "countries": [
+        {
+          "id": "et",
+          "name": "Ethiopia",
+          "iso2": "ET"
+        },
+        {
+          "id": "er",
+          "name": "Eritrea",
+          "iso2": "ER"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Ras Dashen",
+          "elevation_m": 4550,
+          "prominence_m": 3997,
+          "lat": 13.237,
+          "lon": 38.3725,
+          "country_id": "et",
+          "country_name": "Ethiopia",
+          "is_volcano": false,
+          "first_ascent_year": 1841
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Tullu Dimtu",
+          "elevation_m": 4377,
+          "prominence_m": 2527,
+          "lat": 6.8264,
+          "lon": 39.8189,
+          "country_id": "et",
+          "country_name": "Ethiopia",
+          "is_volcano": true,
+          "first_ascent_year": 1958
+        },
+        {
+          "rank_in_range": 3,
+          "name": "Mount Guna",
+          "elevation_m": 4120,
+          "prominence_m": 1510,
+          "lat": 11.7103,
+          "lon": 38.2367,
+          "country_id": "et",
+          "country_name": "Ethiopia",
+          "is_volcano": true,
+          "first_ascent_year": 1900
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Abune Yosef",
+          "elevation_m": 4260,
+          "prominence_m": 1909,
+          "lat": 12.1422,
+          "lon": 39.1806,
+          "country_id": "et",
+          "country_name": "Ethiopia",
+          "is_volcano": true,
+          "first_ascent_year": 1900
+        }
+      ],
+      "crosslinks": [
+        {
+          "target_site": "volcano",
+          "target_slug": "erta-ale",
+          "target_name": "Erta Ale",
+          "relation_note": "Persistent lava lake shield volcano in the adjacent Afar Rift."
+        }
+      ]
+    },
+    {
+      "rank": 13,
+      "id": "transantarctic-mountains",
+      "name": "Transantarctic Mountains",
+      "continent_id": "antarctica",
+      "origin_id": "fault-block",
+      "parent_system": "Antarctic Rift System",
+      "length_km": 3500,
+      "max_width_km": 400,
+      "highest_peak_name": "Mount Kirkpatrick",
+      "highest_peak_m": 4528,
+      "lat": -84.3333,
+      "lon": 166.4167,
+      "bbox_w": -160,
+      "bbox_s": -85.5,
+      "bbox_e": 170,
+      "bbox_n": -70.5,
+      "age_display": "~65 Ma (Cenozoic rift shoulder)",
+      "summary": "One of Earth's longest mountain ranges, cutting across Antarctica to divide the East and West ice sheets.",
+      "geology_note": "Rift-shoulder uplift bordering the West Antarctic Rift System, preserving Permian and Triassic fossil forests and Jurassic basalts.",
+      "wikipedia_slug": "Transantarctic_Mountains",
+      "elevation_rank": 12,
+      "length_rank": 3,
+      "countries": [
+        {
+          "id": "aq",
+          "name": "Antarctica",
+          "iso2": "AQ"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Mount Kirkpatrick",
+          "elevation_m": 4528,
+          "prominence_m": 2601,
+          "lat": -84.3333,
+          "lon": 166.4167,
+          "country_id": "aq",
+          "country_name": "Antarctica",
+          "is_volcano": false,
+          "first_ascent_year": 1908
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Mount Elizabeth",
+          "elevation_m": 4480,
+          "prominence_m": 1657,
+          "lat": -83.9,
+          "lon": 168.3833,
+          "country_id": "aq",
+          "country_name": "Antarctica",
+          "is_volcano": false,
+          "first_ascent_year": 1957
+        },
+        {
+          "rank_in_range": 3,
+          "name": "Mount Markham",
+          "elevation_m": 4350,
+          "prominence_m": 2103,
+          "lat": -82.85,
+          "lon": 161.35,
+          "country_id": "aq",
+          "country_name": "Antarctica",
+          "is_volcano": false,
+          "first_ascent_year": 1902
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Mount Erebus",
+          "elevation_m": 3794,
+          "prominence_m": 3794,
+          "lat": -77.5297,
+          "lon": 167.1533,
+          "country_id": "aq",
+          "country_name": "Antarctica",
+          "is_volcano": true,
+          "first_ascent_year": 1908
+        }
+      ],
+      "crosslinks": []
+    },
+    {
+      "rank": 14,
+      "id": "altai-mountains",
+      "name": "Altai Mountains",
+      "continent_id": "asia",
+      "origin_id": "fault-block",
+      "parent_system": "Central Asian Orogenic Belt",
+      "length_km": 2000,
+      "max_width_km": 350,
+      "highest_peak_name": "Belukha Mountain",
+      "highest_peak_m": 4506,
+      "lat": 49.8069,
+      "lon": 86.5894,
+      "bbox_w": 81,
+      "bbox_s": 44.5,
+      "bbox_e": 100,
+      "bbox_n": 52,
+      "age_display": "~350 Ma (reactivated Cenozoic)",
+      "summary": "Rugged transboundary range spanning Russia, Kazakhstan, China, and Mongolia with alpine glaciers and steppe valleys.",
+      "geology_note": "Ancient Caledonian/Hercynian crust thrust upward along strike-slip faults responding to far-field Himalayan convergence.",
+      "wikipedia_slug": "Altai_Mountains",
+      "elevation_rank": 13,
+      "length_rank": 11,
+      "countries": [
+        {
+          "id": "ru",
+          "name": "Russia",
+          "iso2": "RU"
+        },
+        {
+          "id": "kz",
+          "name": "Kazakhstan",
+          "iso2": "KZ"
+        },
+        {
+          "id": "cn",
+          "name": "China",
+          "iso2": "CN"
+        },
+        {
+          "id": "mn",
+          "name": "Mongolia",
+          "iso2": "MN"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Belukha Mountain",
+          "elevation_m": 4506,
+          "prominence_m": 3343,
+          "lat": 49.8069,
+          "lon": 86.5894,
+          "country_id": "ru",
+          "country_name": "Russia",
+          "is_volcano": false,
+          "first_ascent_year": 1914
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Khüiten Peak",
+          "elevation_m": 4356,
+          "prominence_m": 2342,
+          "lat": 49.1458,
+          "lon": 87.8192,
+          "country_id": "mn",
+          "country_name": "Mongolia",
+          "is_volcano": false,
+          "first_ascent_year": 1963
+        },
+        {
+          "rank_in_range": 3,
+          "name": "Nairamdal Peak",
+          "elevation_m": 4180,
+          "prominence_m": 300,
+          "lat": 49.152,
+          "lon": 87.835,
+          "country_id": "mn",
+          "country_name": "Mongolia",
+          "is_volcano": false,
+          "first_ascent_year": 1963
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Ikh Bogd",
+          "elevation_m": 3957,
+          "prominence_m": 1979,
+          "lat": 44.9967,
+          "lon": 100.2333,
+          "country_id": "mn",
+          "country_name": "Mongolia",
+          "is_volcano": false,
+          "first_ascent_year": 1955
+        }
+      ],
+      "crosslinks": []
+    },
+    {
+      "rank": 15,
+      "id": "sierra-nevada",
+      "name": "Sierra Nevada",
+      "continent_id": "north-america",
+      "origin_id": "fault-block",
+      "parent_system": "American Cordillera",
+      "length_km": 640,
+      "max_width_km": 110,
+      "highest_peak_name": "Mount Whitney",
+      "highest_peak_m": 4421,
+      "lat": 36.5786,
+      "lon": -118.292,
+      "bbox_w": -121,
+      "bbox_s": 35.2,
+      "bbox_e": -117.6,
+      "bbox_n": 40.4,
+      "age_display": "~4–10 Ma (Cenozoic tilt)",
+      "summary": "Dramatic granite range along eastern California famous for Yosemite's glacially carved valleys and Mount Whitney.",
+      "geology_note": "A colossal Mesozoic granite batholith tilted westward as Basin and Range extension lifted the sheer eastern escarpment.",
+      "wikipedia_slug": "Sierra_Nevada",
+      "elevation_rank": 14,
+      "length_rank": 22,
+      "countries": [
+        {
+          "id": "us",
+          "name": "United States",
+          "iso2": "US"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Mount Whitney",
+          "elevation_m": 4421,
+          "prominence_m": 3073,
+          "lat": 36.5786,
+          "lon": -118.292,
+          "country_id": "us",
+          "country_name": "United States",
+          "is_volcano": false,
+          "first_ascent_year": 1873
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Mount Williamson",
+          "elevation_m": 4383,
+          "prominence_m": 511,
+          "lat": 36.6559,
+          "lon": -118.3111,
+          "country_id": "us",
+          "country_name": "United States",
+          "is_volcano": false,
+          "first_ascent_year": 1884
+        },
+        {
+          "rank_in_range": 3,
+          "name": "White Mountain Peak",
+          "elevation_m": 4344,
+          "prominence_m": 2193,
+          "lat": 37.6341,
+          "lon": -118.2557,
+          "country_id": "us",
+          "country_name": "United States",
+          "is_volcano": false,
+          "first_ascent_year": 1870
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Half Dome",
+          "elevation_m": 2694,
+          "prominence_m": 415,
+          "lat": 37.7459,
+          "lon": -119.5332,
+          "country_id": "us",
+          "country_name": "United States",
+          "is_volcano": false,
+          "first_ascent_year": 1875
+        }
+      ],
+      "crosslinks": [
+        {
+          "target_site": "landmark",
+          "target_slug": "yosemite-half-dome-el-capitan",
+          "target_name": "Yosemite Half Dome & El Capitan",
+          "relation_note": "Granite monoliths carved from the Sierra Nevada batholith."
+        },
+        {
+          "target_site": "volcano",
+          "target_slug": "long-valley-caldera",
+          "target_name": "Long Valley Caldera",
+          "relation_note": "Major volcanic caldera on the eastern edge of the Sierra Nevada."
+        },
+        {
+          "target_site": "waterfall",
+          "target_slug": "yosemite-falls-ca",
+          "target_name": "Yosemite Falls",
+          "relation_note": "One of North America's tallest waterfalls inside Yosemite Valley."
+        }
+      ]
+    },
+    {
+      "rank": 16,
+      "id": "cascade-range",
+      "name": "Cascade Range",
+      "continent_id": "north-america",
+      "origin_id": "volcanic",
+      "parent_system": "Pacific Ring of Fire",
+      "length_km": 1100,
+      "max_width_km": 130,
+      "highest_peak_name": "Mount Rainier",
+      "highest_peak_m": 4392,
+      "lat": 46.8523,
+      "lon": -121.7603,
+      "bbox_w": -123.5,
+      "bbox_s": 40.2,
+      "bbox_e": -120.2,
+      "bbox_n": 49.6,
+      "age_display": "~36 Ma (modern arc ~2 Ma)",
+      "summary": "Major volcanic arc spanning from northern California through Oregon and Washington into British Columbia.",
+      "geology_note": "Formed by subduction of the Juan de Fuca Plate beneath North America, producing glaciated stratovolcanoes including Rainier and St. Helens.",
+      "wikipedia_slug": "Cascade_Range",
+      "elevation_rank": 16,
+      "length_rank": 18,
+      "countries": [
+        {
+          "id": "us",
+          "name": "United States",
+          "iso2": "US"
+        },
+        {
+          "id": "ca",
+          "name": "Canada",
+          "iso2": "CA"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Mount Rainier",
+          "elevation_m": 4392,
+          "prominence_m": 4027,
+          "lat": 46.8523,
+          "lon": -121.7603,
+          "country_id": "us",
+          "country_name": "United States",
+          "is_volcano": true,
+          "first_ascent_year": 1870
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Mount Shasta",
+          "elevation_m": 4322,
+          "prominence_m": 2997,
+          "lat": 41.4092,
+          "lon": -122.1949,
+          "country_id": "us",
+          "country_name": "United States",
+          "is_volcano": true,
+          "first_ascent_year": 1854
+        },
+        {
+          "rank_in_range": 3,
+          "name": "Mount Adams",
+          "elevation_m": 3743,
+          "prominence_m": 2474,
+          "lat": 46.2024,
+          "lon": -121.4909,
+          "country_id": "us",
+          "country_name": "United States",
+          "is_volcano": true,
+          "first_ascent_year": 1854
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Mount Hood",
+          "elevation_m": 3429,
+          "prominence_m": 2349,
+          "lat": 45.3736,
+          "lon": -121.6959,
+          "country_id": "us",
+          "country_name": "United States",
+          "is_volcano": true,
+          "first_ascent_year": 1857
+        },
+        {
+          "rank_in_range": 5,
+          "name": "Mount Baker",
+          "elevation_m": 3286,
+          "prominence_m": 2707,
+          "lat": 48.7768,
+          "lon": -121.8145,
+          "country_id": "us",
+          "country_name": "United States",
+          "is_volcano": true,
+          "first_ascent_year": 1868
+        }
+      ],
+      "crosslinks": [
+        {
+          "target_site": "landmark",
+          "target_slug": "mount-hood",
+          "target_name": "Mount Hood",
+          "relation_note": "Oregon's signature mountain landmark."
+        },
+        {
+          "target_site": "landmark",
+          "target_slug": "mount-rainier",
+          "target_name": "Mount Rainier",
+          "relation_note": "Iconic Pacific Northwest landmark."
+        },
+        {
+          "target_site": "volcano",
+          "target_slug": "crater-lake-mount-mazama",
+          "target_name": "Crater Lake (Mount Mazama)",
+          "relation_note": "Deep caldera lake formed ~7,700 years ago."
+        },
+        {
+          "target_site": "volcano",
+          "target_slug": "mount-hood",
+          "target_name": "Mount Hood",
+          "relation_note": "Glaciated stratovolcano and Oregon's highest summit."
+        },
+        {
+          "target_site": "volcano",
+          "target_slug": "mount-rainier",
+          "target_name": "Mount Rainier",
+          "relation_note": "Highest volcano and peak in the Cascade Range."
+        },
+        {
+          "target_site": "volcano",
+          "target_slug": "mount-st-helens",
+          "target_name": "Mount St. Helens",
+          "relation_note": "Site of the historic 1980 explosive eruption in Washington."
+        },
+        {
+          "target_site": "waterfall",
+          "target_slug": "multnomah-falls-or",
+          "target_name": "Multnomah Falls",
+          "relation_note": "Famous Columbia River Gorge waterfall fed by Cascade runoff."
+        }
+      ]
+    },
+    {
+      "rank": 17,
+      "id": "atlas-mountains",
+      "name": "Atlas Mountains",
+      "continent_id": "africa",
+      "origin_id": "fold",
+      "parent_system": "Alpine–Mediterranean Belt",
+      "length_km": 2500,
+      "max_width_km": 300,
+      "highest_peak_name": "Toubkal",
+      "highest_peak_m": 4167,
+      "lat": 31.0592,
+      "lon": -7.9158,
+      "bbox_w": -9.8,
+      "bbox_s": 29.5,
+      "bbox_e": 10.5,
+      "bbox_n": 37,
+      "age_display": "~65–20 Ma (Alpine collision)",
+      "summary": "Sweeping North African mountain system separating Mediterranean and Atlantic coastlines from the Sahara Desert.",
+      "geology_note": "Uplifted during convergence between the African and Eurasian plates, exposing folded Mesozoic limestones and High Atlas crystalline cores.",
+      "wikipedia_slug": "Atlas_Mountains",
+      "elevation_rank": 17,
+      "length_rank": 7,
+      "countries": [
+        {
+          "id": "ma",
+          "name": "Morocco",
+          "iso2": "MA"
+        },
+        {
+          "id": "dz",
+          "name": "Algeria",
+          "iso2": "DZ"
+        },
+        {
+          "id": "tn",
+          "name": "Tunisia",
+          "iso2": "TN"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Toubkal",
+          "elevation_m": 4167,
+          "prominence_m": 3755,
+          "lat": 31.0592,
+          "lon": -7.9158,
+          "country_id": "ma",
+          "country_name": "Morocco",
+          "is_volcano": false,
+          "first_ascent_year": 1923
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Ouanoukrim",
+          "elevation_m": 4089,
+          "prominence_m": 420,
+          "lat": 31.0369,
+          "lon": -7.9497,
+          "country_id": "ma",
+          "country_name": "Morocco",
+          "is_volcano": false,
+          "first_ascent_year": 1924
+        },
+        {
+          "rank_in_range": 3,
+          "name": "M'Goun",
+          "elevation_m": 4071,
+          "prominence_m": 1904,
+          "lat": 31.5083,
+          "lon": -6.4444,
+          "country_id": "ma",
+          "country_name": "Morocco",
+          "is_volcano": false,
+          "first_ascent_year": 1932
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Jebel Ayachi",
+          "elevation_m": 3747,
+          "prominence_m": 1648,
+          "lat": 32.4761,
+          "lon": -4.9261,
+          "country_id": "ma",
+          "country_name": "Morocco",
+          "is_volcano": false,
+          "first_ascent_year": 1920
+        }
+      ],
+      "crosslinks": []
+    },
+    {
+      "rank": 18,
+      "id": "patagonian-andes",
+      "name": "Patagonian Andes",
+      "continent_id": "south-america",
+      "origin_id": "complex",
+      "parent_system": "American Cordillera",
+      "length_km": 2000,
+      "max_width_km": 180,
+      "highest_peak_name": "Monte San Valentín",
+      "highest_peak_m": 4058,
+      "lat": -46.5944,
+      "lon": -73.3444,
+      "bbox_w": -75.8,
+      "bbox_s": -55,
+      "bbox_e": -70.5,
+      "bbox_n": -40,
+      "age_display": "~20–100 Ma (Mesozoic–Cenozoic)",
+      "summary": "Storm-lashed southern spine of South America draped with the Northern and Southern Patagonian Ice Fields and granite spires.",
+      "geology_note": "Sculpted by heavy Pleistocene glaciation carving the Patagonian Batholith above the Chile Triple Junction subduction zone.",
+      "wikipedia_slug": "Patagonian_Andes",
+      "elevation_rank": 18,
+      "length_rank": 12,
+      "countries": [
+        {
+          "id": "cl",
+          "name": "Chile",
+          "iso2": "CL"
+        },
+        {
+          "id": "ar",
+          "name": "Argentina",
+          "iso2": "AR"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Monte San Valentín",
+          "elevation_m": 4058,
+          "prominence_m": 3696,
+          "lat": -46.5944,
+          "lon": -73.3444,
+          "country_id": "cl",
+          "country_name": "Chile",
+          "is_volcano": false,
+          "first_ascent_year": 1952
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Cerro Fitz Roy",
+          "elevation_m": 3405,
+          "prominence_m": 1951,
+          "lat": -49.2711,
+          "lon": -73.0431,
+          "country_id": "ar",
+          "country_name": "Argentina",
+          "is_volcano": false,
+          "first_ascent_year": 1952
+        },
+        {
+          "rank_in_range": 3,
+          "name": "Cerro Torre",
+          "elevation_m": 3128,
+          "prominence_m": 1227,
+          "lat": -49.2931,
+          "lon": -73.0992,
+          "country_id": "ar",
+          "country_name": "Argentina",
+          "is_volcano": false,
+          "first_ascent_year": 1959
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Cerro Paine Grande",
+          "elevation_m": 2884,
+          "prominence_m": 2013,
+          "lat": -51,
+          "lon": -73.0894,
+          "country_id": "cl",
+          "country_name": "Chile",
+          "is_volcano": false,
+          "first_ascent_year": 1957
+        }
+      ],
+      "crosslinks": []
+    },
+    {
+      "rank": 19,
+      "id": "coast-mountains",
+      "name": "Coast Mountains",
+      "continent_id": "north-america",
+      "origin_id": "complex",
+      "parent_system": "American Cordillera",
+      "length_km": 1600,
+      "max_width_km": 300,
+      "highest_peak_name": "Mount Waddington",
+      "highest_peak_m": 4019,
+      "lat": 51.3736,
+      "lon": -125.2636,
+      "bbox_w": -136,
+      "bbox_s": 49.2,
+      "bbox_e": -121.5,
+      "bbox_n": 59.8,
+      "age_display": "~100–50 Ma (Mesozoic–Cenozoic)",
+      "summary": "Steep fjord-cut Pacific range running through British Columbia and southeastern Alaska with massive temperate icefields.",
+      "geology_note": "Accreted oceanic terranes intruded by the Coast Plutonic Complex and sculpted by vigorous coastal glaciation.",
+      "wikipedia_slug": "Coast_Mountains",
+      "elevation_rank": 19,
+      "length_rank": 14,
+      "countries": [
+        {
+          "id": "ca",
+          "name": "Canada",
+          "iso2": "CA"
+        },
+        {
+          "id": "us",
+          "name": "United States",
+          "iso2": "US"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Mount Waddington",
+          "elevation_m": 4019,
+          "prominence_m": 3289,
+          "lat": 51.3736,
+          "lon": -125.2636,
+          "country_id": "ca",
+          "country_name": "Canada",
+          "is_volcano": false,
+          "first_ascent_year": 1936
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Mount Tiedemann",
+          "elevation_m": 3838,
+          "prominence_m": 848,
+          "lat": 51.3944,
+          "lon": -125.2367,
+          "country_id": "ca",
+          "country_name": "Canada",
+          "is_volcano": false,
+          "first_ascent_year": 1939
+        },
+        {
+          "rank_in_range": 3,
+          "name": "Combatant Mountain",
+          "elevation_m": 3762,
+          "prominence_m": 552,
+          "lat": 51.3833,
+          "lon": -125.2167,
+          "country_id": "ca",
+          "country_name": "Canada",
+          "is_volcano": false,
+          "first_ascent_year": 1961
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Monarch Mountain",
+          "elevation_m": 3555,
+          "prominence_m": 2925,
+          "lat": 51.8994,
+          "lon": -125.8764,
+          "country_id": "ca",
+          "country_name": "Canada",
+          "is_volcano": false,
+          "first_ascent_year": 1936
+        }
+      ],
+      "crosslinks": []
+    },
+    {
+      "rank": 20,
+      "id": "southern-alps",
+      "name": "Southern Alps",
+      "continent_id": "oceania",
+      "origin_id": "fold",
+      "parent_system": "Pacific Ring of Fire",
+      "length_km": 500,
+      "max_width_km": 80,
+      "highest_peak_name": "Aoraki / Mount Cook",
+      "highest_peak_m": 3724,
+      "lat": -43.595,
+      "lon": 170.1419,
+      "bbox_w": 166.5,
+      "bbox_s": -46,
+      "bbox_e": 173.8,
+      "bbox_n": -41.5,
+      "age_display": "~5 Ma (late Cenozoic)",
+      "summary": "Rugged spine running the length of New Zealand's South Island, marked by swift uplift and active valley glaciers.",
+      "geology_note": "Formed along the transpressional Alpine Fault where the Pacific and Australian plates grind obliquely past one another.",
+      "wikipedia_slug": "Southern_Alps",
+      "elevation_rank": 20,
+      "length_rank": 24,
+      "countries": [
+        {
+          "id": "nz",
+          "name": "New Zealand",
+          "iso2": "NZ"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Aoraki / Mount Cook",
+          "elevation_m": 3724,
+          "prominence_m": 3724,
+          "lat": -43.595,
+          "lon": 170.1419,
+          "country_id": "nz",
+          "country_name": "New Zealand",
+          "is_volcano": false,
+          "first_ascent_year": 1894
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Mount Tasman",
+          "elevation_m": 3497,
+          "prominence_m": 519,
+          "lat": -43.5653,
+          "lon": 170.1569,
+          "country_id": "nz",
+          "country_name": "New Zealand",
+          "is_volcano": false,
+          "first_ascent_year": 1895
+        },
+        {
+          "rank_in_range": 3,
+          "name": "Mount Aspiring",
+          "elevation_m": 3033,
+          "prominence_m": 2471,
+          "lat": -44.3842,
+          "lon": 168.7281,
+          "country_id": "nz",
+          "country_name": "New Zealand",
+          "is_volcano": false,
+          "first_ascent_year": 1909
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Mount Dampier",
+          "elevation_m": 3440,
+          "prominence_m": 92,
+          "lat": -43.5861,
+          "lon": 170.1458,
+          "country_id": "nz",
+          "country_name": "New Zealand",
+          "is_volcano": false,
+          "first_ascent_year": 1912
+        }
+      ],
+      "crosslinks": [
+        {
+          "target_site": "volcano",
+          "target_slug": "mount-ruapehu",
+          "target_name": "Mount Ruapehu",
+          "relation_note": "Major volcanic summit in New Zealand's North Island arc."
+        },
+        {
+          "target_site": "volcano",
+          "target_slug": "taupo-lake-taupo-caldera",
+          "target_name": "Taupō Volcano",
+          "relation_note": "Massive caldera along New Zealand's volcanic boundary."
+        }
+      ]
+    },
+    {
+      "rank": 21,
+      "id": "drakensberg",
+      "name": "Drakensberg",
+      "continent_id": "africa",
+      "origin_id": "residual",
+      "parent_system": "Great Escarpment",
+      "length_km": 1000,
+      "max_width_km": 150,
+      "highest_peak_name": "Thabana Ntlenyana",
+      "highest_peak_m": 3482,
+      "lat": -29.4683,
+      "lon": 29.2692,
+      "bbox_w": 27,
+      "bbox_s": -31.5,
+      "bbox_e": 31.2,
+      "bbox_n": -23.8,
+      "age_display": "~180 Ma (Jurassic basalt cap)",
+      "summary": "Southern Africa's dramatic escarpment bordering Lesotho and South Africa, known as uKhahlamba or 'Barrier of Spears'.",
+      "geology_note": "Capped by Jurassic Karoo flood basalts atop sandstone cliffs, eroded headward since the breakup of Gondwana.",
+      "wikipedia_slug": "Drakensberg",
+      "elevation_rank": 21,
+      "length_rank": 19,
+      "countries": [
+        {
+          "id": "za",
+          "name": "South Africa",
+          "iso2": "ZA"
+        },
+        {
+          "id": "ls",
+          "name": "Lesotho",
+          "iso2": "LS"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Thabana Ntlenyana",
+          "elevation_m": 3482,
+          "prominence_m": 2390,
+          "lat": -29.4683,
+          "lon": 29.2692,
+          "country_id": "ls",
+          "country_name": "Lesotho",
+          "is_volcano": false,
+          "first_ascent_year": 1951
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Mafadi",
+          "elevation_m": 3450,
+          "prominence_m": 247,
+          "lat": -29.2022,
+          "lon": 29.3578,
+          "country_id": "za",
+          "country_name": "South Africa",
+          "is_volcano": false,
+          "first_ascent_year": 1950
+        },
+        {
+          "rank_in_range": 3,
+          "name": "Champagne Castle",
+          "elevation_m": 3377,
+          "prominence_m": 209,
+          "lat": -29.0933,
+          "lon": 29.3333,
+          "country_id": "za",
+          "country_name": "South Africa",
+          "is_volcano": false,
+          "first_ascent_year": 1860
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Giant's Castle",
+          "elevation_m": 3315,
+          "prominence_m": 150,
+          "lat": -29.3469,
+          "lon": 29.4856,
+          "country_id": "za",
+          "country_name": "South Africa",
+          "is_volcano": false,
+          "first_ascent_year": 1864
+        }
+      ],
+      "crosslinks": []
+    },
+    {
+      "rank": 22,
+      "id": "pyrenees",
+      "name": "Pyrenees",
+      "continent_id": "europe",
+      "origin_id": "fold",
+      "parent_system": "Alpine–Mediterranean Belt",
+      "length_km": 491,
+      "max_width_km": 150,
+      "highest_peak_name": "Aneto",
+      "highest_peak_m": 3404,
+      "lat": 42.6317,
+      "lon": 0.6567,
+      "bbox_w": -2.2,
+      "bbox_s": 42,
+      "bbox_e": 3.4,
+      "bbox_n": 43.3,
+      "age_display": "~85–20 Ma (Pyrenean orogeny)",
+      "summary": "Compact limestone and granite barrier dividing Spain and France across the Isthmus of Iberia.",
+      "geology_note": "Thrust upward when the Iberian microplate collided with and rotated against the Eurasian plate.",
+      "wikipedia_slug": "Pyrenees",
+      "elevation_rank": 22,
+      "length_rank": 25,
+      "countries": [
+        {
+          "id": "es",
+          "name": "Spain",
+          "iso2": "ES"
+        },
+        {
+          "id": "fr",
+          "name": "France",
+          "iso2": "FR"
+        },
+        {
+          "id": "ad",
+          "name": "Andorra",
+          "iso2": "AD"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Aneto",
+          "elevation_m": 3404,
+          "prominence_m": 2812,
+          "lat": 42.6317,
+          "lon": 0.6567,
+          "country_id": "es",
+          "country_name": "Spain",
+          "is_volcano": false,
+          "first_ascent_year": 1842
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Posets",
+          "elevation_m": 3375,
+          "prominence_m": 1142,
+          "lat": 42.6544,
+          "lon": 0.4353,
+          "country_id": "es",
+          "country_name": "Spain",
+          "is_volcano": false,
+          "first_ascent_year": 1856
+        },
+        {
+          "rank_in_range": 3,
+          "name": "Monte Perdido",
+          "elevation_m": 3355,
+          "prominence_m": 973,
+          "lat": 42.6753,
+          "lon": 0.0339,
+          "country_id": "es",
+          "country_name": "Spain",
+          "is_volcano": false,
+          "first_ascent_year": 1802
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Vignemale",
+          "elevation_m": 3298,
+          "prominence_m": 1025,
+          "lat": 42.7739,
+          "lon": -0.1475,
+          "country_id": "fr",
+          "country_name": "France",
+          "is_volcano": false,
+          "first_ascent_year": 1837
+        }
+      ],
+      "crosslinks": []
+    },
+    {
+      "rank": 23,
+      "id": "dolomites",
+      "name": "Dolomites",
+      "continent_id": "europe",
+      "origin_id": "fold",
+      "parent_system": "Alpine–Himalayan Belt",
+      "length_km": 150,
+      "max_width_km": 120,
+      "highest_peak_name": "Marmolada",
+      "highest_peak_m": 3343,
+      "lat": 46.4342,
+      "lon": 11.8506,
+      "bbox_w": 10.8,
+      "bbox_s": 45.9,
+      "bbox_e": 12.7,
+      "bbox_n": 46.8,
+      "age_display": "~250 Ma rock; ~30 Ma uplift",
+      "summary": "Dramatic pale-limestone peaks in northeastern Italy celebrated for sheer vertical walls and pink alpenglow.",
+      "geology_note": "Ancient Triassic coral reefs and carbonate platforms later dolomitized and hoisted skyward during Alpine compression.",
+      "wikipedia_slug": "Dolomites",
+      "elevation_rank": 23,
+      "length_rank": 27,
+      "countries": [
+        {
+          "id": "it",
+          "name": "Italy",
+          "iso2": "IT"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Marmolada",
+          "elevation_m": 3343,
+          "prominence_m": 2131,
+          "lat": 46.4342,
+          "lon": 11.8506,
+          "country_id": "it",
+          "country_name": "Italy",
+          "is_volcano": false,
+          "first_ascent_year": 1864
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Antelao",
+          "elevation_m": 3264,
+          "prominence_m": 1735,
+          "lat": 46.4525,
+          "lon": 12.2606,
+          "country_id": "it",
+          "country_name": "Italy",
+          "is_volcano": false,
+          "first_ascent_year": 1863
+        },
+        {
+          "rank_in_range": 3,
+          "name": "Tofana di Mezzo",
+          "elevation_m": 3244,
+          "prominence_m": 1369,
+          "lat": 46.5508,
+          "lon": 12.0658,
+          "country_id": "it",
+          "country_name": "Italy",
+          "is_volcano": false,
+          "first_ascent_year": 1863
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Tre Cime di Lavaredo",
+          "elevation_m": 2999,
+          "prominence_m": 663,
+          "lat": 46.6186,
+          "lon": 12.3025,
+          "country_id": "it",
+          "country_name": "Italy",
+          "is_volcano": false,
+          "first_ascent_year": 1869
+        }
+      ],
+      "crosslinks": [
+        {
+          "target_site": "landmark",
+          "target_slug": "dolomites-tre-cime-di-lavaredo",
+          "target_name": "Dolomites Tre Cime di Lavaredo",
+          "relation_note": "Signature sheer limestone spires in the Italian Dolomites."
+        }
+      ]
+    },
+    {
+      "rank": 24,
+      "id": "carpathians",
+      "name": "Carpathians",
+      "continent_id": "europe",
+      "origin_id": "fold",
+      "parent_system": "Alpine–Himalayan Belt",
+      "length_km": 1500,
+      "max_width_km": 300,
+      "highest_peak_name": "Gerlachovský štít",
+      "highest_peak_m": 2655,
+      "lat": 49.1642,
+      "lon": 20.1342,
+      "bbox_w": 17,
+      "bbox_s": 44.5,
+      "bbox_e": 26.8,
+      "bbox_n": 49.7,
+      "age_display": "~65–15 Ma (Alpine orogeny)",
+      "summary": "Broad forested arc curving across Central and Eastern Europe through Slovakia, Poland, Ukraine, and Romania.",
+      "geology_note": "Fold-and-thrust belt encircling the Pannonian Basin with crystalline Tatra cores and outer flysch ridges.",
+      "wikipedia_slug": "Carpathians",
+      "elevation_rank": 24,
+      "length_rank": 16,
+      "countries": [
+        {
+          "id": "sk",
+          "name": "Slovakia",
+          "iso2": "SK"
+        },
+        {
+          "id": "pl",
+          "name": "Poland",
+          "iso2": "PL"
+        },
+        {
+          "id": "ua",
+          "name": "Ukraine",
+          "iso2": "UA"
+        },
+        {
+          "id": "ro",
+          "name": "Romania",
+          "iso2": "RO"
+        },
+        {
+          "id": "cz",
+          "name": "Czechia",
+          "iso2": "CZ"
+        },
+        {
+          "id": "hu",
+          "name": "Hungary",
+          "iso2": "HU"
+        },
+        {
+          "id": "rs",
+          "name": "Serbia",
+          "iso2": "RS"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Gerlachovský štít",
+          "elevation_m": 2655,
+          "prominence_m": 2355,
+          "lat": 49.1642,
+          "lon": 20.1342,
+          "country_id": "sk",
+          "country_name": "Slovakia",
+          "is_volcano": false,
+          "first_ascent_year": 1834
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Lomnický štít",
+          "elevation_m": 2634,
+          "prominence_m": 442,
+          "lat": 49.195,
+          "lon": 20.2131,
+          "country_id": "sk",
+          "country_name": "Slovakia",
+          "is_volcano": false,
+          "first_ascent_year": 1793
+        },
+        {
+          "rank_in_range": 3,
+          "name": "Moldoveanu Peak",
+          "elevation_m": 2544,
+          "prominence_m": 2046,
+          "lat": 45.6003,
+          "lon": 24.7364,
+          "country_id": "ro",
+          "country_name": "Romania",
+          "is_volcano": false,
+          "first_ascent_year": 1830
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Rysy",
+          "elevation_m": 2499,
+          "prominence_m": 163,
+          "lat": 49.1794,
+          "lon": 20.0881,
+          "country_id": "pl",
+          "country_name": "Poland",
+          "is_volcano": false,
+          "first_ascent_year": 1840
+        }
+      ],
+      "crosslinks": []
+    },
+    {
+      "rank": 25,
+      "id": "scandinavian-mountains",
+      "name": "Scandinavian Mountains",
+      "continent_id": "europe",
+      "origin_id": "residual",
+      "parent_system": "Caledonian Belt",
+      "length_km": 1700,
+      "max_width_km": 320,
+      "highest_peak_name": "Galdhøpiggen",
+      "highest_peak_m": 2469,
+      "lat": 61.6365,
+      "lon": 8.3125,
+      "bbox_w": 4.8,
+      "bbox_s": 58.5,
+      "bbox_e": 24.5,
+      "bbox_n": 70.5,
+      "age_display": "~420 Ma (Caledonian orogeny)",
+      "summary": "Glacially carved highland backbone of Norway and Sweden rising steeply above deep western fjords.",
+      "geology_note": "Remnants of the ancient Caledonian mountain chain formed by Laurentia–Baltica collision, heavily reworked by Quaternary ice sheets.",
+      "wikipedia_slug": "Scandinavian_Mountains",
+      "elevation_rank": 25,
+      "length_rank": 13,
+      "countries": [
+        {
+          "id": "no",
+          "name": "Norway",
+          "iso2": "NO"
+        },
+        {
+          "id": "se",
+          "name": "Sweden",
+          "iso2": "SE"
+        },
+        {
+          "id": "fi",
+          "name": "Finland",
+          "iso2": "FI"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Galdhøpiggen",
+          "elevation_m": 2469,
+          "prominence_m": 2372,
+          "lat": 61.6365,
+          "lon": 8.3125,
+          "country_id": "no",
+          "country_name": "Norway",
+          "is_volcano": false,
+          "first_ascent_year": 1850
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Glittertind",
+          "elevation_m": 2465,
+          "prominence_m": 995,
+          "lat": 61.6514,
+          "lon": 8.5575,
+          "country_id": "no",
+          "country_name": "Norway",
+          "is_volcano": false,
+          "first_ascent_year": 1841
+        },
+        {
+          "rank_in_range": 3,
+          "name": "Store Skagastølstind",
+          "elevation_m": 2405,
+          "prominence_m": 1013,
+          "lat": 61.4614,
+          "lon": 7.8714,
+          "country_id": "no",
+          "country_name": "Norway",
+          "is_volcano": false,
+          "first_ascent_year": 1876
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Kebnekaise",
+          "elevation_m": 2097,
+          "prominence_m": 1744,
+          "lat": 67.9017,
+          "lon": 18.5167,
+          "country_id": "se",
+          "country_name": "Sweden",
+          "is_volcano": false,
+          "first_ascent_year": 1883
+        }
+      ],
+      "crosslinks": []
+    },
+    {
+      "rank": 26,
+      "id": "great-dividing-range",
+      "name": "Great Dividing Range",
+      "continent_id": "oceania",
+      "origin_id": "residual",
+      "parent_system": "Eastern Australian Highlands",
+      "length_km": 3500,
+      "max_width_km": 300,
+      "highest_peak_name": "Mount Kosciuszko",
+      "highest_peak_m": 2228,
+      "lat": -36.4561,
+      "lon": 148.2636,
+      "bbox_w": 141,
+      "bbox_s": -38.2,
+      "bbox_e": 153.6,
+      "bbox_n": -10.5,
+      "age_display": "~300 Ma (Paleozoic)",
+      "summary": "Australia's longest mountain chain, paralleling the east coast from Queensland to Victoria.",
+      "geology_note": "Ancient eroded fold belt and volcanic plateaus separating coastal watersheds from the dry interior plains.",
+      "wikipedia_slug": "Great_Dividing_Range",
+      "elevation_rank": 26,
+      "length_rank": 4,
+      "countries": [
+        {
+          "id": "au",
+          "name": "Australia",
+          "iso2": "AU"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Mount Kosciuszko",
+          "elevation_m": 2228,
+          "prominence_m": 2228,
+          "lat": -36.4561,
+          "lon": 148.2636,
+          "country_id": "au",
+          "country_name": "Australia",
+          "is_volcano": false,
+          "first_ascent_year": 1840
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Mount Townsend",
+          "elevation_m": 2209,
+          "prominence_m": 189,
+          "lat": -36.4256,
+          "lon": 148.2597,
+          "country_id": "au",
+          "country_name": "Australia",
+          "is_volcano": false,
+          "first_ascent_year": 1885
+        },
+        {
+          "rank_in_range": 3,
+          "name": "Mount Bogong",
+          "elevation_m": 1986,
+          "prominence_m": 1233,
+          "lat": -36.7322,
+          "lon": 147.3056,
+          "country_id": "au",
+          "country_name": "Australia",
+          "is_volcano": false,
+          "first_ascent_year": 1854
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Mount Bartle Frere",
+          "elevation_m": 1622,
+          "prominence_m": 1425,
+          "lat": -17.3992,
+          "lon": 145.8178,
+          "country_id": "au",
+          "country_name": "Australia",
+          "is_volcano": false,
+          "first_ascent_year": 1886
+        }
+      ],
+      "crosslinks": []
+    },
+    {
+      "rank": 27,
+      "id": "appalachian-mountains",
+      "name": "Appalachian Mountains",
+      "continent_id": "north-america",
+      "origin_id": "residual",
+      "parent_system": "Appalachian–Caledonian Belt",
+      "length_km": 2400,
+      "max_width_km": 400,
+      "highest_peak_name": "Mount Mitchell",
+      "highest_peak_m": 2037,
+      "lat": 35.7649,
+      "lon": -82.2651,
+      "bbox_w": -86,
+      "bbox_s": 33.5,
+      "bbox_e": -66.5,
+      "bbox_n": 48.5,
+      "age_display": "~480–260 Ma (Paleozoic)",
+      "summary": "Ancient forested ridges stretching across eastern North America from Alabama to Newfoundland.",
+      "geology_note": "Formed during three Paleozoic collision phases culminating in Pangaea, later worn into rounded parallel valleys and ridges.",
+      "wikipedia_slug": "Appalachian_Mountains",
+      "elevation_rank": 27,
+      "length_rank": 10,
+      "countries": [
+        {
+          "id": "us",
+          "name": "United States",
+          "iso2": "US"
+        },
+        {
+          "id": "ca",
+          "name": "Canada",
+          "iso2": "CA"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Mount Mitchell",
+          "elevation_m": 2037,
+          "prominence_m": 1857,
+          "lat": 35.7649,
+          "lon": -82.2651,
+          "country_id": "us",
+          "country_name": "United States",
+          "is_volcano": false,
+          "first_ascent_year": 1835
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Kuwohi (Clingmans Dome)",
+          "elevation_m": 2025,
+          "prominence_m": 1376,
+          "lat": 35.5629,
+          "lon": -83.4986,
+          "country_id": "us",
+          "country_name": "United States",
+          "is_volcano": false,
+          "first_ascent_year": 1859
+        },
+        {
+          "rank_in_range": 3,
+          "name": "Mount Washington",
+          "elevation_m": 1917,
+          "prominence_m": 1874,
+          "lat": 44.2706,
+          "lon": -71.3033,
+          "country_id": "us",
+          "country_name": "United States",
+          "is_volcano": false,
+          "first_ascent_year": 1642
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Mount Katahdin",
+          "elevation_m": 1606,
+          "prominence_m": 1307,
+          "lat": 45.9044,
+          "lon": -68.9213,
+          "country_id": "us",
+          "country_name": "United States",
+          "is_volcano": false,
+          "first_ascent_year": 1804
+        }
+      ],
+      "crosslinks": []
+    },
+    {
+      "rank": 28,
+      "id": "ural-mountains",
+      "name": "Ural Mountains",
+      "continent_id": "asia",
+      "origin_id": "residual",
+      "parent_system": "Uralian Orogenic Belt",
+      "length_km": 2500,
+      "max_width_km": 150,
+      "highest_peak_name": "Mount Narodnaya",
+      "highest_peak_m": 1895,
+      "lat": 65.035,
+      "lon": 60.1125,
+      "bbox_w": 57.5,
+      "bbox_s": 49.5,
+      "bbox_e": 67.5,
+      "bbox_n": 68.8,
+      "age_display": "~300–250 Ma (Permian)",
+      "summary": "Traditional north–south boundary between Europe and Asia extending from the Arctic coast to the Kazakh steppe.",
+      "geology_note": "Deeply eroded Paleozoic suture belt marking the collision of Baltica and Kazakhstania–Siberia.",
+      "wikipedia_slug": "Ural_Mountains",
+      "elevation_rank": 28,
+      "length_rank": 8,
+      "countries": [
+        {
+          "id": "ru",
+          "name": "Russia",
+          "iso2": "RU"
+        },
+        {
+          "id": "kz",
+          "name": "Kazakhstan",
+          "iso2": "KZ"
+        }
+      ],
+      "peaks": [
+        {
+          "rank_in_range": 1,
+          "name": "Mount Narodnaya",
+          "elevation_m": 1895,
+          "prominence_m": 1772,
+          "lat": 65.035,
+          "lon": 60.1125,
+          "country_id": "ru",
+          "country_name": "Russia",
+          "is_volcano": false,
+          "first_ascent_year": 1929
+        },
+        {
+          "rank_in_range": 2,
+          "name": "Mount Karpinsky",
+          "elevation_m": 1878,
+          "prominence_m": 240,
+          "lat": 65.0567,
+          "lon": 60.0889,
+          "country_id": "ru",
+          "country_name": "Russia",
+          "is_volcano": false,
+          "first_ascent_year": 1929
+        },
+        {
+          "rank_in_range": 3,
+          "name": "Manaraga",
+          "elevation_m": 1662,
+          "prominence_m": 650,
+          "lat": 65.0444,
+          "lon": 59.7667,
+          "country_id": "ru",
+          "country_name": "Russia",
+          "is_volcano": false,
+          "first_ascent_year": 1927
+        },
+        {
+          "rank_in_range": 4,
+          "name": "Mount Yamantau",
+          "elevation_m": 1640,
+          "prominence_m": 1330,
+          "lat": 54.255,
+          "lon": 58.1019,
+          "country_id": "ru",
+          "country_name": "Russia",
+          "is_volcano": false,
+          "first_ascent_year": 1920
+        }
+      ],
+      "crosslinks": []
+    }
+  ]
+}

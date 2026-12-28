@@ -1,0 +1,54 @@
+id,name,iso2,continent_id
+np,Nepal,NP,asia
+cn,China,CN,asia
+in,India,IN,asia
+bt,Bhutan,BT,asia
+pk,Pakistan,PK,asia
+af,Afghanistan,AF,asia
+tj,Tajikistan,TJ,asia
+kg,Kyrgyzstan,KG,asia
+kz,Kazakhstan,KZ,asia
+uz,Uzbekistan,UZ,asia
+ru,Russia,RU,asia
+mn,Mongolia,MN,asia
+fr,France,FR,europe
+ch,Switzerland,CH,europe
+it,Italy,IT,europe
+at,Austria,AT,europe
+de,Germany,DE,europe
+si,Slovenia,SI,europe
+li,Liechtenstein,LI,europe
+mc,Monaco,MC,europe
+es,Spain,ES,europe
+ad,Andorra,AD,europe
+sk,Slovakia,SK,europe
+pl,Poland,PL,europe
+ua,Ukraine,UA,europe
+ro,Romania,RO,europe
+cz,Czechia,CZ,europe
+hu,Hungary,HU,europe
+rs,Serbia,RS,europe
+no,Norway,NO,europe
+se,Sweden,SE,europe
+fi,Finland,FI,europe
+us,United States,US,north-america
+ca,Canada,CA,north-america
+ar,Argentina,AR,south-america
+cl,Chile,CL,south-america
+pe,Peru,PE,south-america
+bo,Bolivia,BO,south-america
+ec,Ecuador,EC,south-america
+co,Colombia,CO,south-america
+ve,Venezuela,VE,south-america
+ma,Morocco,MA,africa
+dz,Algeria,DZ,africa
+tn,Tunisia,TN,africa
+et,Ethiopia,ET,africa
+er,Eritrea,ER,africa
+za,South Africa,ZA,africa
+ls,Lesotho,LS,africa
+ug,Uganda,UG,africa
+cd,DR Congo,CD,africa
+nz,New Zealand,NZ,oceania
+au,Australia,AU,oceania
+aq,Antarctica,AQ,antarctica

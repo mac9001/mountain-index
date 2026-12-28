@@ -1,0 +1,6 @@
+id,name,sort_order,description
+fold,Fold Mountains,1,"Formed where tectonic plates collide, crumpling and thrusting crustal rock upward over tens of millions of years."
+volcanic,Volcanic Arc & Rift,2,"Built primarily by subduction-zone magma or rift-related eruptions forming chains of stratovolcanoes and plateaus."
+fault-block,Fault-Block Mountains,3,"Raised along steep normal faults where crustal blocks tilt or uplift relative to neighboring valleys."
+complex,Complex / Polygenic,4,"Shaped by multiple overlapping tectonic regimes including collision, strike-slip faulting, and volcanism."
+residual,Residual / Ancient Highland,5,"Old eroded orogenic belts and escarpments whose original peaks have been worn down over hundreds of millions of years."
