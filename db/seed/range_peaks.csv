@@ -1,0 +1,117 @@
+range_id,rank_in_range,name,elevation_m,prominence_m,lat,lon,country_id,is_volcano,first_ascent_year
+himalayas,1,Mount Everest,8849,8849,27.9881,86.9250,np,0,1953
+himalayas,2,Kangchenjunga,8586,3922,27.7025,88.1475,np,0,1955
+himalayas,3,Lhotse,8516,610,27.9617,86.9333,np,0,1956
+himalayas,4,Makalu,8485,2378,27.8897,87.0889,np,0,1955
+himalayas,5,Cho Oyu,8188,2340,28.0942,86.6608,np,0,1954
+karakoram,1,K2,8611,4020,35.8800,76.5151,pk,0,1954
+karakoram,2,Gasherbrum I,8080,2155,35.7244,76.6961,pk,0,1958
+karakoram,3,Broad Peak,8051,1701,35.8117,76.5650,pk,0,1957
+karakoram,4,Gasherbrum II,8035,1524,35.7583,76.6533,pk,0,1956
+andes,1,Aconcagua,6961,6961,-32.6532,-70.0109,ar,0,1897
+andes,2,Ojos del Salado,6893,3688,-27.1097,-68.5414,cl,1,1937
+andes,3,Huascarán,6768,2776,-9.1225,-77.6042,pe,0,1932
+andes,4,Llullaillaco,6739,2344,-24.7200,-68.5367,ar,1,1952
+andes,5,Cotopaxi,5897,2403,-0.6838,-78.4372,ec,1,1872
+alaska-range,1,Denali,6190,6144,63.0692,-151.0070,us,0,1913
+alaska-range,2,Mount Foraker,5304,2210,62.9604,-151.3997,us,0,1934
+alaska-range,3,Mount Hunter,4442,1415,62.9504,-151.0915,us,0,1954
+alaska-range,4,Mount Hayes,4216,3507,63.6203,-146.7178,us,0,1941
+alps,1,Mont Blanc,4806,4695,45.8326,6.8652,fr,0,1786
+alps,2,Monte Rosa (Dufourspitze),4634,2165,45.9367,7.8669,ch,0,1855
+alps,3,Dom,4545,1046,46.0942,7.8586,ch,0,1858
+alps,4,Matterhorn,4478,1040,45.9766,7.6586,ch,0,1865
+alps,5,Jungfrau,4158,687,46.5475,7.9625,ch,0,1811
+rocky-mountains,1,Mount Elbert,4401,2772,39.1178,-106.4454,us,0,1874
+rocky-mountains,2,Mount Massive,4398,592,39.1875,-106.4757,us,0,1873
+rocky-mountains,3,Mount Robson,3954,2829,53.1105,-119.1566,ca,0,1913
+rocky-mountains,4,Grand Teton,4199,1995,43.7412,-110.8024,us,0,1898
+rocky-mountains,5,Longs Peak,4346,896,40.2550,-105.6151,us,0,1868
+hindu-kush,1,Tirich Mir,7708,3910,36.2569,71.8428,pk,0,1950
+hindu-kush,2,Noshaq,7492,2024,36.4322,71.8294,af,0,1960
+hindu-kush,3,Istor-o-Nal,7403,1043,36.3822,71.8944,pk,0,1955
+hindu-kush,4,Saraghrar,7340,1979,36.5486,72.1153,pk,0,1959
+tian-shan,1,Jengish Chokusu,7439,4148,42.0350,80.1292,kg,0,1956
+tian-shan,2,Khan Tengri,7010,1685,42.2108,80.1753,kz,0,1931
+tian-shan,3,Tomur Peak,7439,4148,42.0350,80.1292,cn,0,1977
+tian-shan,4,Pik Talgar,4979,1796,43.1181,77.3408,kz,0,1935
+kunlun-mountains,1,Liushi Shan,7167,1946,35.3156,80.9167,cn,0,1986
+kunlun-mountains,2,Ulugh Muztagh,6973,1943,36.4133,87.3836,cn,0,1985
+kunlun-mountains,3,Bukadaban Feng,6860,1922,36.0233,90.9153,cn,0,1989
+kunlun-mountains,4,Yuzhu Peak,6178,1080,35.6472,94.2256,cn,0,1983
+sierra-nevada-de-santa-marta,1,Pico Cristóbal Colón,5730,5509,10.8386,-73.6869,co,0,1939
+sierra-nevada-de-santa-marta,2,Pico Simón Bolívar,5730,100,10.8380,-73.6942,co,0,1939
+sierra-nevada-de-santa-marta,3,Pico Ojeda,5490,410,10.8220,-73.6190,co,0,1943
+rwenzori-mountains,1,Mount Stanley,5109,3951,0.3858,29.8722,ug,0,1906
+rwenzori-mountains,2,Mount Speke,4890,720,0.4083,29.8919,ug,0,1906
+rwenzori-mountains,3,Mount Baker,4844,507,0.3653,29.8925,ug,0,1906
+rwenzori-mountains,4,Mount Emin,4798,490,0.4567,29.9000,cd,0,1906
+ethiopian-highlands,1,Ras Dashen,4550,3997,13.2370,38.3725,et,0,1841
+ethiopian-highlands,2,Tullu Dimtu,4377,2527,6.8264,39.8189,et,1,1958
+ethiopian-highlands,3,Mount Guna,4120,1510,11.7103,38.2367,et,1,1900
+ethiopian-highlands,4,Abune Yosef,4260,1909,12.1422,39.1806,et,1,1900
+transantarctic-mountains,1,Mount Kirkpatrick,4528,2601,-84.3333,166.4167,aq,0,1908
+transantarctic-mountains,2,Mount Elizabeth,4480,1657,-83.9000,168.3833,aq,0,1957
+transantarctic-mountains,3,Mount Markham,4350,2103,-82.8500,161.3500,aq,0,1902
+transantarctic-mountains,4,Mount Erebus,3794,3794,-77.5297,167.1533,aq,1,1908
+altai-mountains,1,Belukha Mountain,4506,3343,49.8069,86.5894,ru,0,1914
+altai-mountains,2,Khüiten Peak,4356,2342,49.1458,87.8192,mn,0,1963
+altai-mountains,3,Nairamdal Peak,4180,300,49.1520,87.8350,mn,0,1963
+altai-mountains,4,Ikh Bogd,3957,1979,44.9967,100.2333,mn,0,1955
+sierra-nevada,1,Mount Whitney,4421,3073,36.5786,-118.2920,us,0,1873
+sierra-nevada,2,Mount Williamson,4383,511,36.6559,-118.3111,us,0,1884
+sierra-nevada,3,White Mountain Peak,4344,2193,37.6341,-118.2557,us,0,1870
+sierra-nevada,4,Half Dome,2694,415,37.7459,-119.5332,us,0,1875
+cascade-range,1,Mount Rainier,4392,4027,46.8523,-121.7603,us,1,1870
+cascade-range,2,Mount Shasta,4322,2997,41.4092,-122.1949,us,1,1854
+cascade-range,3,Mount Adams,3743,2474,46.2024,-121.4909,us,1,1854
+cascade-range,4,Mount Hood,3429,2349,45.3736,-121.6959,us,1,1857
+cascade-range,5,Mount Baker,3286,2707,48.7768,-121.8145,us,1,1868
+coast-mountains,1,Mount Waddington,4019,3289,51.3736,-125.2636,ca,0,1936
+coast-mountains,2,Mount Tiedemann,3838,848,51.3944,-125.2367,ca,0,1939
+coast-mountains,3,Combatant Mountain,3762,552,51.3833,-125.2167,ca,0,1961
+coast-mountains,4,Monarch Mountain,3555,2925,51.8994,-125.8764,ca,0,1936
+atlas-mountains,1,Toubkal,4167,3755,31.0592,-7.9158,ma,0,1923
+atlas-mountains,2,Ouanoukrim,4089,420,31.0369,-7.9497,ma,0,1924
+atlas-mountains,3,M'Goun,4071,1904,31.5083,-6.4444,ma,0,1932
+atlas-mountains,4,Jebel Ayachi,3747,1648,32.4761,-4.9261,ma,0,1920
+patagonian-andes,1,Monte San Valentín,4058,3696,-46.5944,-73.3444,cl,0,1952
+patagonian-andes,2,Cerro Fitz Roy,3405,1951,-49.2711,-73.0431,ar,0,1952
+patagonian-andes,3,Cerro Torre,3128,1227,-49.2931,-73.0992,ar,0,1959
+patagonian-andes,4,Cerro Paine Grande,2884,2013,-51.0000,-73.0894,cl,0,1957
+southern-alps,1,Aoraki / Mount Cook,3724,3724,-43.5950,170.1419,nz,0,1894
+southern-alps,2,Mount Tasman,3497,519,-43.5653,170.1569,nz,0,1895
+southern-alps,3,Mount Aspiring,3033,2471,-44.3842,168.7281,nz,0,1909
+southern-alps,4,Mount Dampier,3440,92,-43.5861,170.1458,nz,0,1912
+drakensberg,1,Thabana Ntlenyana,3482,2390,-29.4683,29.2692,ls,0,1951
+drakensberg,2,Mafadi,3450,247,-29.2022,29.3578,za,0,1950
+drakensberg,3,Champagne Castle,3377,209,-29.0933,29.3333,za,0,1860
+drakensberg,4,Giant's Castle,3315,150,-29.3469,29.4856,za,0,1864
+pyrenees,1,Aneto,3404,2812,42.6317,0.6567,es,0,1842
+pyrenees,2,Posets,3375,1142,42.6544,0.4353,es,0,1856
+pyrenees,3,Monte Perdido,3355,973,42.6753,0.0339,es,0,1802
+pyrenees,4,Vignemale,3298,1025,42.7739,-0.1475,fr,0,1837
+dolomites,1,Marmolada,3343,2131,46.4342,11.8506,it,0,1864
+dolomites,2,Antelao,3264,1735,46.4525,12.2606,it,0,1863
+dolomites,3,Tofana di Mezzo,3244,1369,46.5508,12.0658,it,0,1863
+dolomites,4,Tre Cime di Lavaredo,2999,663,46.6186,12.3025,it,0,1869
+carpathians,1,Gerlachovský štít,2655,2355,49.1642,20.1342,sk,0,1834
+carpathians,2,Lomnický štít,2634,442,49.1950,20.2131,sk,0,1793
+carpathians,3,Moldoveanu Peak,2544,2046,45.6003,24.7364,ro,0,1830
+carpathians,4,Rysy,2499,163,49.1794,20.0881,pl,0,1840
+scandinavian-mountains,1,Galdhøpiggen,2469,2372,61.6365,8.3125,no,0,1850
+scandinavian-mountains,2,Glittertind,2465,995,61.6514,8.5575,no,0,1841
+scandinavian-mountains,3,Store Skagastølstind,2405,1013,61.4614,7.8714,no,0,1876
+scandinavian-mountains,4,Kebnekaise,2097,1744,67.9017,18.5167,se,0,1883
+great-dividing-range,1,Mount Kosciuszko,2228,2228,-36.4561,148.2636,au,0,1840
+great-dividing-range,2,Mount Townsend,2209,189,-36.4256,148.2597,au,0,1885
+great-dividing-range,3,Mount Bogong,1986,1233,-36.7322,147.3056,au,0,1854
+great-dividing-range,4,Mount Bartle Frere,1622,1425,-17.3992,145.8178,au,0,1886
+appalachian-mountains,1,Mount Mitchell,2037,1857,35.7649,-82.2651,us,0,1835
+appalachian-mountains,2,Kuwohi (Clingmans Dome),2025,1376,35.5629,-83.4986,us,0,1859
+appalachian-mountains,3,Mount Washington,1917,1874,44.2706,-71.3033,us,0,1642
+appalachian-mountains,4,Mount Katahdin,1606,1307,45.9044,-68.9213,us,0,1804
+ural-mountains,1,Mount Narodnaya,1895,1772,65.0350,60.1125,ru,0,1929
+ural-mountains,2,Mount Karpinsky,1878,240,65.0567,60.0889,ru,0,1929
+ural-mountains,3,Manaraga,1662,650,65.0444,59.7667,ru,0,1927
+ural-mountains,4,Mount Yamantau,1640,1330,54.2550,58.1019,ru,0,1920

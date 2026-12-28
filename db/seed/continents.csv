@@ -1,0 +1,8 @@
+id,name,sort_order,description
+asia,Asia,1,"Home to Earth's highest fold belts, including the Himalayas, Karakoram, Hindu Kush, Tian Shan, and Kunlun systems."
+south-america,South America,2,"Anchored by the Andes, the longest continental mountain range on Earth, plus Patagonian icefields and coastal massifs."
+north-america,North America,3,"Spanned by the Western Cordillera from Alaska to the Rockies, volcanic Cascades, fault-block Sierra Nevada, and ancient Appalachians."
+europe,Europe,4,"Defined by the Alpine-Carpathian arc, Pyrenees, Dolomites, and glaciated Scandinavian Mountains."
+africa,Africa,5,"Includes the fold-built Atlas Mountains, volcanic Ethiopian Highlands, escarpment Drakensberg, and block-faulted Rwenzori."
+oceania,Oceania,6,"Features the glaciated Southern Alps of New Zealand and Australia's ancient Great Dividing Range."
+antarctica,Antarctica,7,"Crossed by the Transantarctic Mountains dividing East and West Antarctica."
