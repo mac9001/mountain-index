@@ -1,0 +1,9 @@
+node_modules/
+dist/
+dist-ssr/
+db/*.sqlite
+db/*.sqlite-*
+.cloudflare/
+.env
+.env.*
+*.log
