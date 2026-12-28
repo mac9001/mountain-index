@@ -8,11 +8,11 @@ export const originsMap = new Map<string, Origin>(dataset.origins.map((o) => [o.
 export const rangesMap = new Map<string, MountainRange>(dataset.ranges.map((r) => [r.id, r]));
 
 export const VOLCANO_SITE_URL = (
-  import.meta.env.VITE_VOLCANO_SITE_URL ?? 'https://volcano-index.mac9001.workers.dev'
+  import.meta.env.VITE_VOLCANO_SITE_URL ?? 'https://volcanoindex.mainindex.fun'
 ).replace(/\/$/, '');
 
 export const LANDMARK_SITE_URL = (
-  import.meta.env.VITE_LANDMARK_SITE_URL ?? 'https://landmark-index.mac9001.workers.dev'
+  import.meta.env.VITE_LANDMARK_SITE_URL ?? 'https://landmarkindex.mainindex.fun'
 ).replace(/\/$/, '');
 
 export const WATERFALL_SITE_URL = (

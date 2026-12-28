@@ -6,7 +6,7 @@ import { build } from 'vite';
 const ROOT = process.cwd();
 const DIST = path.join(ROOT, 'dist');
 const SSR_OUT = path.join(ROOT, 'dist-ssr');
-const SITE_URL = (process.env.SITE_URL || 'https://mountainindex.fun').replace(/\/$/, '');
+const SITE_URL = (process.env.SITE_URL || 'https://mountainindex.mainindex.fun').replace(/\/$/, '');
 const GTM_ID = process.env.GTM_ID || '';
 const GA_ID = process.env.GA_ID || '';
 const ADSENSE_CLIENT = process.env.ADSENSE_CLIENT || '';
