@@ -1,11 +1,12 @@
 import rawData from './mountains.json';
-import type { Continent, CrosslinkSite, MountainRange, MountainsDataset, Origin } from '../types';
+import type { Continent, CrosslinkSite, MountainRange, MountainsDataset, Origin, Subrange } from '../types';
 
 export const dataset = rawData as MountainsDataset;
 
 export const continentsMap = new Map<string, Continent>(dataset.continents.map((c) => [c.id, c]));
 export const originsMap = new Map<string, Origin>(dataset.origins.map((o) => [o.id, o]));
 export const rangesMap = new Map<string, MountainRange>(dataset.ranges.map((r) => [r.id, r]));
+export const subrangesMap = new Map<string, Subrange>((dataset.subranges ?? []).map((s) => [s.id, s]));
 
 export const VOLCANO_SITE_URL = (
   import.meta.env.VITE_VOLCANO_SITE_URL ?? 'https://volcanoindex.mainindex.fun'

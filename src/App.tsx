@@ -5,6 +5,8 @@ import { GroupPage } from './pages/GroupPage';
 import { HomePage } from './pages/HomePage';
 import { RangeDetailPage } from './pages/RangeDetailPage';
 import { RangesPage } from './pages/RangesPage';
+import { SubrangeDetailPage } from './pages/SubrangeDetailPage';
+import { SubrangesPage } from './pages/SubrangesPage';
 import { AboutPage, ContactPage, PrivacyPage, TermsPage } from './pages/StaticPages';
 
 export function App() {
@@ -16,6 +18,10 @@ export function App() {
         <Route path="/ranges" element={<RangesPage />} />
         <Route path="/ranges/:id/" element={<RangeDetailPage />} />
         <Route path="/ranges/:id" element={<RangeDetailPage />} />
+        <Route path="/subranges/" element={<SubrangesPage />} />
+        <Route path="/subranges" element={<SubrangesPage />} />
+        <Route path="/subranges/:id/" element={<SubrangeDetailPage />} />
+        <Route path="/subranges/:id" element={<SubrangeDetailPage />} />
         <Route path="/continents/:id/" element={<GroupPage kind="continent" />} />
         <Route path="/continents/:id" element={<GroupPage kind="continent" />} />
         <Route path="/origins/:id/" element={<GroupPage kind="origin" />} />

@@ -36,6 +36,7 @@ export function RangeDetailPage() {
   const peers = dataset.ranges.filter(
     (r) => r.continent_id === range.continent_id && r.id !== range.id
   );
+  const childSubranges = (dataset.subranges ?? []).filter((s) => s.parent_range_id === range.id);
   const compareSeed = Array.from(new Set([range.id, 'himalayas', 'andes', 'alps'])).slice(0, 4);
 
   return (
@@ -180,6 +181,34 @@ export function RangeDetailPage() {
         <h2 id="geology-heading">Geology &amp; Formation</h2>
         <p>{range.geology_note}</p>
       </section>
+
+      {childSubranges.length > 0 && (
+        <section className="section-block" aria-labelledby="subranges-heading">
+          <h2 id="subranges-heading">Notable Sub-Ranges &amp; Massifs</h2>
+          <div className="range-grid">
+            {childSubranges.map((s) => (
+              <Link key={s.id} to={`/subranges/${s.id}/`} className="range-card">
+                <div className="range-card-head">
+                  <span className="pill-tag">Sub-Range</span>
+                  <span className="mono">{formatLength(s.length_km)}</span>
+                </div>
+                <h3>{s.name}</h3>
+                <p className="muted">{s.summary}</p>
+                <dl className="card-stats">
+                  <div>
+                    <dt>Highest Peak</dt>
+                    <dd>{s.highest_peak_name}</dd>
+                  </div>
+                  <div>
+                    <dt>Elevation</dt>
+                    <dd className="mono">{formatElevation(s.highest_peak_m)}</dd>
+                  </div>
+                </dl>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
 
       <RangeComparer initialIds={compareSeed} title={`Compare ${range.name}`} />
 

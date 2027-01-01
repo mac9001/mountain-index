@@ -45,6 +45,23 @@ export function GroupPage({ kind }: { kind: 'continent' | 'origin' }) {
           <RangeCard key={r.id} range={r} />
         ))}
       </div>
+
+      <section className="seo-guide" style={{ marginTop: '2.5rem', paddingTop: '1.5rem', borderTop: '1px solid var(--border, #2a3441)' }}>
+        <h2>About {meta.name} Mountain Systems</h2>
+        <p>
+          {kind === 'continent'
+            ? `${meta.name} hosts ${items.length} major ${items.length === 1 ? 'mountain range' : 'mountain ranges'} in the Mountain Index Phase 1 atlas. Across this region, topography reflects the interplay between plate tectonics, glacial carving, river incision, and regional climate belts.`
+            : `${meta.name} mountain systems account for ${items.length} major ${items.length === 1 ? 'range' : 'ranges'} in the Mountain Index Phase 1 atlas. Each belt preserves a distinct structural history—from crustal shortening and thrust faulting to volcanic construction and long-term erosional unroofing.`}
+        </p>
+        <p>
+          {items.length > 0 && (() => {
+            const tallest = [...items].sort((a, b) => (b.highest_peak_m || 0) - (a.highest_peak_m || 0))[0];
+            const longest = [...items].sort((a, b) => (b.length_km || 0) - (a.length_km || 0))[0];
+            return `Within this group, ${tallest.name} reaches the highest elevation at ${tallest.highest_peak_m?.toLocaleString('en-US')} m (${tallest.highest_peak_name}), while ${longest.name} spans the greatest horizontal distance at roughly ${longest.length_km?.toLocaleString('en-US')} km.`;
+          })()}
+          {' '}Select any range card above to inspect its interactive Natural Earth boundary map, elevation profile, signature summits, drainage basins, and neighboring tectonic belts, or use the <Link to="/compare/">Range Comparer</Link> to plot elevations and lengths side by side. Every range profile combines standardized peak heights, crustal origin notes, and drainage divides so continental and volcanic systems can be compared accurately across all seven continents.
+        </p>
+      </section>
     </div>
   );
 }

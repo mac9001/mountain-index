@@ -82,6 +82,7 @@ function writeRoute(routePath, title, description, extra = {}) {
 
 const continentsMap = new Map(data.continents.map((c) => [c.id, c]));
 const originsMap = new Map(data.origins.map((o) => [o.id, o]));
+const rangesMap = new Map(data.ranges.map((r) => [r.id, r]));
 
 const routes = [
   {
@@ -93,6 +94,11 @@ const routes = [
     path: '/ranges/',
     title: 'All Mountain Ranges — Mountain Index',
     description: `Browse and filter ${data.counts.ranges} major mountain ranges by continent, geologic origin, peak elevation, and total length.`,
+  },
+  {
+    path: '/subranges/',
+    title: 'Mountain Sub-Ranges & Massifs — Mountain Index',
+    description: `Explore ${data.counts.subranges} major mountain sub-ranges and massifs across all seven continents, linked to their parent mountain systems.`,
   },
   {
     path: '/compare/',
@@ -206,6 +212,46 @@ for (const r of data.ranges) {
           {
             '@type': 'FAQPage',
             mainEntity: faqEntities,
+          },
+          {
+            '@type': 'BreadcrumbList',
+            itemListElement: breadcrumbItems,
+          },
+        ],
+      },
+    },
+  });
+}
+
+for (const s of data.subranges || []) {
+  const parent = rangesMap.get(s.parent_range_id);
+  const continent = continentsMap.get(s.continent_id);
+  const breadcrumbItems = [
+    { '@type': 'ListItem', position: 1, name: 'Mountain Index', item: `${SITE_URL}/` },
+    { '@type': 'ListItem', position: 2, name: 'Sub-Ranges', item: `${SITE_URL}/subranges/` },
+    ...(parent ? [{ '@type': 'ListItem', position: 3, name: parent.name, item: `${SITE_URL}/ranges/${parent.id}/` }] : []),
+    { '@type': 'ListItem', position: parent ? 4 : 3, name: s.name, item: `${SITE_URL}/subranges/${s.id}/` },
+  ];
+  routes.push({
+    path: `/subranges/${s.id}/`,
+    title: `${s.name} (${parent?.name ?? s.parent_range_id}) — Peaks & Geology | Mountain Index`,
+    description: `${s.name}, a sub-range of the ${parent?.name ?? s.parent_range_id}: highest peak ${s.highest_peak_name} (${s.highest_peak_m.toLocaleString('en-US')} m). ${s.summary}`.slice(0, 160),
+    extra: {
+      jsonLd: {
+        '@context': 'https://schema.org',
+        '@graph': [
+          {
+            '@type': 'Place',
+            name: s.name,
+            description: s.summary,
+            url: `${SITE_URL}/subranges/${s.id}/`,
+            geo: {
+              '@type': 'GeoCoordinates',
+              latitude: s.lat,
+              longitude: s.lon,
+              elevation: s.highest_peak_m,
+            },
+            sameAs: s.wikipedia_slug ? [`https://en.wikipedia.org/wiki/${s.wikipedia_slug}`] : undefined,
           },
           {
             '@type': 'BreadcrumbList',

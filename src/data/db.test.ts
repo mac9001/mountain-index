@@ -7,6 +7,7 @@ import {
   formatLength,
   originsMap,
   rangesMap,
+  subrangesMap,
 } from './db';
 
 describe('Mountain Index Phase 1 dataset', () => {
@@ -45,5 +46,20 @@ describe('Mountain Index Phase 1 dataset', () => {
     expect(formatElevation(8849)).toBe('8,849 m (29,032 ft)');
     expect(formatLength(7000)).toBe('7,000 km (4,350 mi)');
     expect(formatCoords(27.988, 86.925)).toBe('27.988° N, 86.925° E');
+  });
+
+  it('includes valid sub-ranges linked to all 28 parent ranges', () => {
+    expect(dataset.counts.subranges).toBe(dataset.subranges.length);
+    expect(dataset.subranges.length).toBeGreaterThanOrEqual(56);
+    expect(subrangesMap.size).toBe(dataset.subranges.length);
+    const coveredRanges = new Set<string>();
+    for (const s of dataset.subranges) {
+      expect(rangesMap.has(s.parent_range_id)).toBe(true);
+      expect(continentsMap.has(s.continent_id)).toBe(true);
+      expect(s.bbox_s).toBeLessThan(s.bbox_n);
+      expect(s.bbox_w).toBeLessThan(s.bbox_e);
+      coveredRanges.add(s.parent_range_id);
+    }
+    expect(coveredRanges.size).toBe(28);
   });
 });

@@ -1,7 +1,8 @@
 {
-  "generatedAt": "2026-12-28T16:34:45.612Z",
+  "generatedAt": "2027-01-01T21:22:47.975Z",
   "counts": {
     "ranges": 28,
+    "subranges": 64,
     "continents": 7,
     "origins": 5,
     "countries": 53,
@@ -524,6 +525,12 @@
           "target_name": "Mount Everest (Sagarmatha / Chomolungma)",
           "relation_note": "Earth's highest peak above sea level inside the central Himalayas."
         }
+      ],
+      "subrange_ids": [
+        "mahalangur-himal",
+        "kangchenjunga-himal",
+        "annapurna-himal",
+        "langtang-himal"
       ]
     },
     {
@@ -616,7 +623,12 @@
           "first_ascent_year": 1956
         }
       ],
-      "crosslinks": []
+      "crosslinks": [],
+      "subrange_ids": [
+        "baltoro-muztagh",
+        "hispar-muztagh",
+        "panmah-muztagh"
+      ]
     },
     {
       "rank": 3,
@@ -777,6 +789,12 @@
           "target_name": "Yumbilla Falls",
           "relation_note": "Towering multi-tiered waterfall in Peru's Amazonas region."
         }
+      ],
+      "subrange_ids": [
+        "puna-de-atacama",
+        "cordillera-blanca",
+        "cordillera-huayhuash",
+        "cordillera-real-bolivia"
       ]
     },
     {
@@ -872,6 +890,10 @@
           "target_name": "Novarupta",
           "relation_note": "Source of the largest volcanic eruption of the 20th century (1912)."
         }
+      ],
+      "subrange_ids": [
+        "st-elias-mountains",
+        "wrangell-mountains"
       ]
     },
     {
@@ -1020,6 +1042,12 @@
           "target_name": "Mont Blanc (Aiguille du Midi)",
           "relation_note": "Highest summit of the Alps on the French–Italian border."
         }
+      ],
+      "subrange_ids": [
+        "mont-blanc-massif",
+        "pennine-alps",
+        "bernese-alps",
+        "julian-alps"
       ]
     },
     {
@@ -1144,6 +1172,13 @@
           "target_name": "Takakkaw Falls",
           "relation_note": "Towering Canadian Rockies waterfall in Yoho National Park."
         }
+      ],
+      "subrange_ids": [
+        "sawatch-range",
+        "san-juan-mountains",
+        "front-range",
+        "teton-range",
+        "canadian-rockies"
       ]
     },
     {
@@ -1236,7 +1271,11 @@
           "first_ascent_year": 1959
         }
       ],
-      "crosslinks": []
+      "crosslinks": [],
+      "subrange_ids": [
+        "wakhan-corridor-pamir",
+        "swat-kohistan"
+      ]
     },
     {
       "rank": 8,
@@ -1333,7 +1372,11 @@
           "first_ascent_year": 1935
         }
       ],
-      "crosslinks": []
+      "crosslinks": [],
+      "subrange_ids": [
+        "kokshaal-too",
+        "terskey-ala-too"
+      ]
     },
     {
       "rank": 9,
@@ -1415,7 +1458,11 @@
           "first_ascent_year": 1983
         }
       ],
-      "crosslinks": []
+      "crosslinks": [],
+      "subrange_ids": [
+        "west-kunlun",
+        "bayankala-mountains"
+      ]
     },
     {
       "rank": 10,
@@ -1485,7 +1532,10 @@
           "first_ascent_year": 1943
         }
       ],
-      "crosslinks": []
+      "crosslinks": [],
+      "subrange_ids": [
+        "san-lorenzo-ridge"
+      ]
     },
     {
       "rank": 11,
@@ -1572,7 +1622,10 @@
           "first_ascent_year": 1906
         }
       ],
-      "crosslinks": []
+      "crosslinks": [],
+      "subrange_ids": [
+        "mount-stanley-massif"
+      ]
     },
     {
       "rank": 12,
@@ -1666,6 +1719,10 @@
           "target_name": "Erta Ale",
           "relation_note": "Persistent lava lake shield volcano in the adjacent Afar Rift."
         }
+      ],
+      "subrange_ids": [
+        "simien-mountains",
+        "bale-mountains"
       ]
     },
     {
@@ -1748,7 +1805,11 @@
           "first_ascent_year": 1908
         }
       ],
-      "crosslinks": []
+      "crosslinks": [],
+      "subrange_ids": [
+        "queen-maud-mountains",
+        "royal-society-range"
+      ]
     },
     {
       "rank": 14,
@@ -1845,7 +1906,11 @@
           "first_ascent_year": 1955
         }
       ],
-      "crosslinks": []
+      "crosslinks": [],
+      "subrange_ids": [
+        "katun-range",
+        "tavan-bogd"
+      ]
     },
     {
       "rank": 15,
@@ -1946,6 +2011,10 @@
           "target_name": "Yosemite Falls",
           "relation_note": "One of North America's tallest waterfalls inside Yosemite Valley."
         }
+      ],
+      "subrange_ids": [
+        "whitney-eastern-crest",
+        "yosemite-high-sierra"
       ]
     },
     {
@@ -2088,6 +2157,10 @@
           "target_name": "Multnomah Falls",
           "relation_note": "Famous Columbia River Gorge waterfall fed by Cascade runoff."
         }
+      ],
+      "subrange_ids": [
+        "high-cascades-oregon",
+        "north-cascades"
       ]
     },
     {
@@ -2180,7 +2253,11 @@
           "first_ascent_year": 1920
         }
       ],
-      "crosslinks": []
+      "crosslinks": [],
+      "subrange_ids": [
+        "high-atlas",
+        "middle-atlas"
+      ]
     },
     {
       "rank": 18,
@@ -2267,7 +2344,11 @@
           "first_ascent_year": 1957
         }
       ],
-      "crosslinks": []
+      "crosslinks": [],
+      "subrange_ids": [
+        "fitz-roy-massif",
+        "cordillera-paine"
+      ]
     },
     {
       "rank": 19,
@@ -2354,7 +2435,11 @@
           "first_ascent_year": 1936
         }
       ],
-      "crosslinks": []
+      "crosslinks": [],
+      "subrange_ids": [
+        "pacific-ranges",
+        "stikine-icecap"
+      ]
     },
     {
       "rank": 20,
@@ -2449,6 +2534,10 @@
           "target_name": "Taupō Volcano",
           "relation_note": "Massive caldera along New Zealand's volcanic boundary."
         }
+      ],
+      "subrange_ids": [
+        "aoraki-mount-cook-range",
+        "arthur-pass-range"
       ]
     },
     {
@@ -2536,7 +2625,11 @@
           "first_ascent_year": 1864
         }
       ],
-      "crosslinks": []
+      "crosslinks": [],
+      "subrange_ids": [
+        "maloti-mountains",
+        "northern-drakensberg"
+      ]
     },
     {
       "rank": 22,
@@ -2628,7 +2721,11 @@
           "first_ascent_year": 1837
         }
       ],
-      "crosslinks": []
+      "crosslinks": [],
+      "subrange_ids": [
+        "maladeta-massif",
+        "monte-perdido-massif"
+      ]
     },
     {
       "rank": 23,
@@ -2717,6 +2814,10 @@
           "target_name": "Dolomites Tre Cime di Lavaredo",
           "relation_note": "Signature sheer limestone spires in the Italian Dolomites."
         }
+      ],
+      "subrange_ids": [
+        "marmolada-group",
+        "sella-group"
       ]
     },
     {
@@ -2829,7 +2930,11 @@
           "first_ascent_year": 1840
         }
       ],
-      "crosslinks": []
+      "crosslinks": [],
+      "subrange_ids": [
+        "high-tatras",
+        "fagaras-mountains"
+      ]
     },
     {
       "rank": 25,
@@ -2921,7 +3026,11 @@
           "first_ascent_year": 1883
         }
       ],
-      "crosslinks": []
+      "crosslinks": [],
+      "subrange_ids": [
+        "jotunheimen",
+        "kebnekaise-massif"
+      ]
     },
     {
       "rank": 26,
@@ -3003,7 +3112,11 @@
           "first_ascent_year": 1886
         }
       ],
-      "crosslinks": []
+      "crosslinks": [],
+      "subrange_ids": [
+        "snowy-mountains",
+        "blue-mountains-nsw"
+      ]
     },
     {
       "rank": 27,
@@ -3090,7 +3203,11 @@
           "first_ascent_year": 1804
         }
       ],
-      "crosslinks": []
+      "crosslinks": [],
+      "subrange_ids": [
+        "blue-ridge-mountains",
+        "white-mountains-nh"
+      ]
     },
     {
       "rank": 28,
@@ -3177,7 +3294,1229 @@
           "first_ascent_year": 1920
         }
       ],
-      "crosslinks": []
+      "crosslinks": [],
+      "subrange_ids": [
+        "nether-polar-urals",
+        "southern-urals"
+      ]
+    }
+  ],
+  "subranges": [
+    {
+      "id": "mahalangur-himal",
+      "name": "Mahalangur Himal",
+      "parent_range_id": "himalayas",
+      "continent_id": "asia",
+      "highest_peak_name": "Mount Everest",
+      "highest_peak_m": 8849,
+      "length_km": 130,
+      "lat": 27.9881,
+      "lon": 86.925,
+      "bbox_w": 86.4,
+      "bbox_s": 27.7,
+      "bbox_e": 87.3,
+      "bbox_n": 28.3,
+      "summary": "The highest mountain sub-range on Earth, spanning the Khumbu region of Nepal and Tibet and containing four of the world's six highest peaks.",
+      "geology_note": "Uplifted along the Main Central Thrust and South Tibetan Detachment, exposing High Himalayan leucogranites and Ordovician limestone summit beds.",
+      "highlights": "Mount Everest (8,849 m), Lhotse (8,516 m), Makalu (8,485 m), Cho Oyu (8,188 m), Khumbu Icefall, and Gokyo Lakes.",
+      "wikipedia_slug": "Mahalangur_Himal"
+    },
+    {
+      "id": "baltoro-muztagh",
+      "name": "Baltoro Muztagh",
+      "parent_range_id": "karakoram",
+      "continent_id": "asia",
+      "highest_peak_name": "K2",
+      "highest_peak_m": 8611,
+      "length_km": 110,
+      "lat": 35.88,
+      "lon": 76.5151,
+      "bbox_w": 76,
+      "bbox_s": 35.5,
+      "bbox_e": 77,
+      "bbox_n": 36.2,
+      "summary": "Central Karakoram sub-range holding K2 and four eight-thousanders above the 63-kilometer Baltoro Glacier.",
+      "geology_note": "Carved from the Karakoram Batholith and high-grade metamorphic gneisses along the northern margin of the Indian–Asian collision zone.",
+      "highlights": "K2 (8,611 m), Broad Peak (8,051 m), Gasherbrum I & II, Trango Towers, and Concordia.",
+      "wikipedia_slug": "Baltoro_Muztagh"
+    },
+    {
+      "id": "kangchenjunga-himal",
+      "name": "Kangchenjunga Himal",
+      "parent_range_id": "himalayas",
+      "continent_id": "asia",
+      "highest_peak_name": "Kangchenjunga",
+      "highest_peak_m": 8586,
+      "length_km": 90,
+      "lat": 27.7025,
+      "lon": 88.1475,
+      "bbox_w": 87.8,
+      "bbox_s": 27.4,
+      "bbox_e": 88.5,
+      "bbox_n": 28,
+      "summary": "Eastern Himalayan massif straddling the Nepal–Sikkim border and anchored by the world's third-highest mountain.",
+      "geology_note": "Consists of Precambrian-to-Paleozoic Darjeeling and Kangchenjunga gneisses sculpted by radial valley glaciers including the Zemu Glacier.",
+      "highlights": "Kangchenjunga (8,586 m), Jannu (7,711 m), Kabru, and Zemu Glacier.",
+      "wikipedia_slug": "Kangchenjunga"
+    },
+    {
+      "id": "annapurna-himal",
+      "name": "Annapurna Himal",
+      "parent_range_id": "himalayas",
+      "continent_id": "asia",
+      "highest_peak_name": "Annapurna I",
+      "highest_peak_m": 8091,
+      "length_km": 55,
+      "lat": 28.5961,
+      "lon": 83.8203,
+      "bbox_w": 83.5,
+      "bbox_s": 28.3,
+      "bbox_e": 84.4,
+      "bbox_n": 28.8,
+      "summary": "Compact 55-kilometer massif in north-central Nepal bounded by the Kali Gandaki Gorge on the west and the Marshyangdi River on the east.",
+      "geology_note": "Composed of Paleozoic Tethyan sedimentary strata thrust over crystalline basement rock, carved by intense monsoonal erosion and deep river gorges.",
+      "highlights": "Annapurna I (8,091 m), Machapuchare (6,993 m), Annapurna Sanctuary, and Thorong La Pass.",
+      "wikipedia_slug": "Annapurna"
+    },
+    {
+      "id": "hispar-muztagh",
+      "name": "Hispar Muztagh",
+      "parent_range_id": "karakoram",
+      "continent_id": "asia",
+      "highest_peak_name": "Distaghil Sar",
+      "highest_peak_m": 7885,
+      "length_km": 120,
+      "lat": 36.3258,
+      "lon": 75.1883,
+      "bbox_w": 74.6,
+      "bbox_s": 36,
+      "bbox_e": 75.8,
+      "bbox_n": 36.6,
+      "summary": "Western Karakoram sub-range north of the Hispar Glacier and Hunza Valley in Gilgit-Baltistan, Pakistan.",
+      "geology_note": "Exposed granitoid plutons and metasedimentary schists deformed by rapid crustal thickening and steep glacial incision.",
+      "highlights": "Distaghil Sar (7,885 m), Kunyang Chhish (7,852 m), Kanjut Sar, and Biafo–Hispar glacial highway.",
+      "wikipedia_slug": "Hispar_Muztagh"
+    },
+    {
+      "id": "wakhan-corridor-pamir",
+      "name": "Wakhan & Eastern Hindu Kush",
+      "parent_range_id": "hindu-kush",
+      "continent_id": "asia",
+      "highest_peak_name": "Noshaq",
+      "highest_peak_m": 7492,
+      "length_km": 260,
+      "lat": 36.4322,
+      "lon": 71.8383,
+      "bbox_w": 70.5,
+      "bbox_s": 36,
+      "bbox_e": 74.6,
+      "bbox_n": 37.3,
+      "summary": "High glacial divide linking the Hindu Kush, Pamir, and Karakoram along Afghanistan's narrow Wakhan Corridor.",
+      "geology_note": "Deformed Paleozoic–Mesozoic metasediments and granitoid intrusions caught in the Pamir syntaxis.",
+      "highlights": "Noshaq (7,492 m), Tirich Mir (7,708 m), and Wakhjir Pass.",
+      "wikipedia_slug": "Wakhan_Corridor"
+    },
+    {
+      "id": "kokshaal-too",
+      "name": "Kokshaal-Too",
+      "parent_range_id": "tian-shan",
+      "continent_id": "asia",
+      "highest_peak_name": "Jengish Chokusu",
+      "highest_peak_m": 7439,
+      "length_km": 570,
+      "lat": 42.035,
+      "lon": 80.1292,
+      "bbox_w": 76,
+      "bbox_s": 40.8,
+      "bbox_e": 81.2,
+      "bbox_n": 42.5,
+      "summary": "Highest and most heavily glaciated sub-range of the Tian Shan along the Kyrgyzstan–China border.",
+      "geology_note": "Folded Paleozoic marine carbonates and granitic massifs hosting the 61-kilometer South Inylchek Glacier.",
+      "highlights": "Jengish Chokusu (7,439 m), Khan Tengri (7,010 m), and Merzbacher Lake.",
+      "wikipedia_slug": "Kokshaal_Too"
+    },
+    {
+      "id": "panmah-muztagh",
+      "name": "Panmah Muztagh",
+      "parent_range_id": "karakoram",
+      "continent_id": "asia",
+      "highest_peak_name": "Baintha Brakk",
+      "highest_peak_m": 7285,
+      "length_km": 80,
+      "lat": 35.9486,
+      "lon": 75.7525,
+      "bbox_w": 75.4,
+      "bbox_s": 35.7,
+      "bbox_e": 76.2,
+      "bbox_n": 36.2,
+      "summary": "Rugged granite spire sub-range between the Biafo and Baltoro glaciers famous for severe technical rock climbing.",
+      "geology_note": "Sheer Cretaceous–Miocene granite spires and gneiss walls uplifted at one of the fastest exhumation rates in the Karakoram.",
+      "highlights": "Baintha Brakk (The Ogre, 7,285 m), Latok I–III, and Choktoi Glacier.",
+      "wikipedia_slug": "Panmah_Muztagh"
+    },
+    {
+      "id": "langtang-himal",
+      "name": "Langtang Himal",
+      "parent_range_id": "himalayas",
+      "continent_id": "asia",
+      "highest_peak_name": "Langtang Lirung",
+      "highest_peak_m": 7227,
+      "length_km": 70,
+      "lat": 28.2572,
+      "lon": 85.5158,
+      "bbox_w": 85.2,
+      "bbox_s": 28,
+      "bbox_e": 85.9,
+      "bbox_n": 28.5,
+      "summary": "Glaciated Himalayan sub-range north of Kathmandu Valley along the Nepal–Tibet border, drained by the Trishuli and Langtang rivers.",
+      "geology_note": "Formed from high-grade metamorphic gneisses and migmatites of the Greater Himalayan Sequence exposed by rapid Quaternary exhumation.",
+      "highlights": "Langtang Lirung (7,227 m), Shishapangma (8,027 m), Gosainkunda alpine lakes, and Kyanjin Gompa.",
+      "wikipedia_slug": "Langtang_Himal"
+    },
+    {
+      "id": "west-kunlun",
+      "name": "Western Kunlun Shan",
+      "parent_range_id": "kunlun-mountains",
+      "continent_id": "asia",
+      "highest_peak_name": "Liushi Shan",
+      "highest_peak_m": 7167,
+      "length_km": 650,
+      "lat": 35.3156,
+      "lon": 80.9167,
+      "bbox_w": 75,
+      "bbox_s": 34.8,
+      "bbox_e": 83,
+      "bbox_n": 37.5,
+      "summary": "Arid high-altitude wall rising sharply above the southwestern Tarim Basin and Taklamakan Desert.",
+      "geology_note": "Active thrust belt along the Altyn Tagh and Karakax fault systems exposing Paleozoic arc terranes and Neogene volcanic fields.",
+      "highlights": "Liushi Shan (7,167 m), Ashikule volcanic field, and Karakash River.",
+      "wikipedia_slug": "Kunlun_Mountains"
+    },
+    {
+      "id": "puna-de-atacama",
+      "name": "Puna de Atacama",
+      "parent_range_id": "andes",
+      "continent_id": "south-america",
+      "highest_peak_name": "Ojos del Salado",
+      "highest_peak_m": 6893,
+      "length_km": 450,
+      "lat": -27.1094,
+      "lon": -68.5414,
+      "bbox_w": -69.5,
+      "bbox_s": -28.5,
+      "bbox_e": -66.5,
+      "bbox_n": -22.5,
+      "summary": "High arid volcanic plateau straddling the Chile–Argentina border and hosting the highest volcanoes on Earth.",
+      "geology_note": "Thickened Andean crust (>65 km) topped by Neogene–Quaternary calc-alkaline stratovolcanoes and evaporite salars.",
+      "highlights": "Ojos del Salado (6,893 m), Llullaillaco (6,739 m), Salar de Arizaro, and Laguna Verde.",
+      "wikipedia_slug": "Puna_de_Atacama"
+    },
+    {
+      "id": "cordillera-blanca",
+      "name": "Cordillera Blanca",
+      "parent_range_id": "andes",
+      "continent_id": "south-america",
+      "highest_peak_name": "Huascarán",
+      "highest_peak_m": 6768,
+      "length_km": 180,
+      "lat": -9.1214,
+      "lon": -77.6042,
+      "bbox_w": -78,
+      "bbox_s": -10,
+      "bbox_e": -77,
+      "bbox_n": -8.3,
+      "summary": "Earth's highest tropical mountain range, stretching 180 km through Peru's Ancash region with more than 700 glaciers.",
+      "geology_note": "A Miocene granodiorite batholith intruded into Jurassic–Cretaceous marine sediments and uplifted along the active Cordillera Blanca Normal Fault.",
+      "highlights": "Huascarán (6,768 m), Alpamayo (5,947 m), Laguna 69, and Huascarán National Park.",
+      "wikipedia_slug": "Cordillera_Blanca"
+    },
+    {
+      "id": "cordillera-huayhuash",
+      "name": "Cordillera Huayhuash",
+      "parent_range_id": "andes",
+      "continent_id": "south-america",
+      "highest_peak_name": "Yerupajá",
+      "highest_peak_m": 6617,
+      "length_km": 30,
+      "lat": -10.2667,
+      "lon": -76.9,
+      "bbox_w": -77.1,
+      "bbox_s": -10.5,
+      "bbox_e": -76.7,
+      "bbox_n": -10.1,
+      "summary": "Compact 30-kilometer knife-edge Andean sub-range south of the Cordillera Blanca celebrated for dramatic alpine circuits.",
+      "geology_note": "Folded Cretaceous limestones, shales, and quartzites intruded by Tertiary granitoids and sharpened by Pleistocene valley glaciers.",
+      "highlights": "Yerupajá (6,617 m), Siula Grande (6,344 m), and Laguna Carhuacocha.",
+      "wikipedia_slug": "Cordillera_Huayhuash"
+    },
+    {
+      "id": "cordillera-real-bolivia",
+      "name": "Cordillera Real",
+      "parent_range_id": "andes",
+      "continent_id": "south-america",
+      "highest_peak_name": "Illimani",
+      "highest_peak_m": 6438,
+      "length_km": 125,
+      "lat": -16.6542,
+      "lon": -67.7847,
+      "bbox_w": -68.6,
+      "bbox_s": -16.9,
+      "bbox_e": -67.5,
+      "bbox_n": -15.7,
+      "summary": "Glaciated granitic spine rising directly above La Paz and Lake Titicaca across Bolivia's Eastern Cordillera.",
+      "geology_note": "Paleozoic slates and sandstones intruded by Triassic–Jurassic tin-bearing granite plutons and deeply eroded by cirque glaciers.",
+      "highlights": "Illimani (6,438 m), Illampu (6,368 m), Huayna Potosí (6,088 m), and Chacaltaya.",
+      "wikipedia_slug": "Cordillera_Real_(Bolivia)"
+    },
+    {
+      "id": "st-elias-mountains",
+      "name": "Saint Elias Mountains",
+      "parent_range_id": "alaska-range",
+      "continent_id": "north-america",
+      "highest_peak_name": "Mount Logan",
+      "highest_peak_m": 5959,
+      "length_km": 400,
+      "lat": 60.5672,
+      "lon": -140.4055,
+      "bbox_w": -143,
+      "bbox_s": 59,
+      "bbox_e": -136.5,
+      "bbox_n": 61.6,
+      "summary": "Coastal sub-range spanning Alaska, Yukon, and British Columbia with the highest coastal relief and largest non-polar icefields in North America.",
+      "geology_note": "Formed by ongoing collision and subduction of the Yakutat microplate beneath North America along the Fairweather–St. Elias fault system.",
+      "highlights": "Mount Logan (5,959 m), Mount Saint Elias (5,489 m), Hubbard Glacier, and Kluane National Park.",
+      "wikipedia_slug": "Saint_Elias_Mountains"
+    },
+    {
+      "id": "swat-kohistan",
+      "name": "Swat Kohistan",
+      "parent_range_id": "hindu-kush",
+      "continent_id": "asia",
+      "highest_peak_name": "Falak Sar",
+      "highest_peak_m": 5918,
+      "length_km": 120,
+      "lat": 35.6,
+      "lon": 72.75,
+      "bbox_w": 72.2,
+      "bbox_s": 35.1,
+      "bbox_e": 73.3,
+      "bbox_n": 36,
+      "summary": "Forested and glaciated transition zone between the eastern Hindu Kush and western Himalayas in northern Pakistan.",
+      "geology_note": "Accreted Kohistan Island Arc diorites and amphibolites sandwiched between the Eurasian and Indian plates.",
+      "highlights": "Falak Sar (5,918 m), Mahodand Lake, and Kalam Valley.",
+      "wikipedia_slug": "Swat_Kohistan"
+    },
+    {
+      "id": "bayankala-mountains",
+      "name": "Bayan Har Mountains",
+      "parent_range_id": "kunlun-mountains",
+      "continent_id": "asia",
+      "highest_peak_name": "Golog Shan",
+      "highest_peak_m": 5369,
+      "length_km": 780,
+      "lat": 34.1,
+      "lon": 97.5,
+      "bbox_w": 94,
+      "bbox_s": 32.5,
+      "bbox_e": 101.5,
+      "bbox_n": 35.5,
+      "summary": "Eastern Kunlun branch forming the high watershed between the Yellow River and Yangtze River basins on the Tibetan Plateau.",
+      "geology_note": "Triassic Songpan–Garzê flysch sediments intensely folded and uplifted along the Kunlun–Garzê fault zone.",
+      "highlights": "Yellow River headwaters, Yushu plateau valleys, and permafrost wetlands.",
+      "wikipedia_slug": "Bayan_Har_Mountains"
+    },
+    {
+      "id": "terskey-ala-too",
+      "name": "Terskey Ala-too",
+      "parent_range_id": "tian-shan",
+      "continent_id": "asia",
+      "highest_peak_name": "Karakol Peak",
+      "highest_peak_m": 5216,
+      "length_km": 375,
+      "lat": 42.14,
+      "lon": 78.47,
+      "bbox_w": 75.8,
+      "bbox_s": 41.6,
+      "bbox_e": 80,
+      "bbox_n": 42.7,
+      "summary": "Glaciated northern rim enclosing Lake Issyk-Kul's southern shore in eastern Kyrgyzstan.",
+      "geology_note": "Caledonian granites and Paleozoic schists uplifted along reverse faults during Cenozoic Tian Shan reactivation.",
+      "highlights": "Karakol Peak (5,216 m), Ala-Kul alpine lake, and Jeti-Ögüz red sandstone cliffs.",
+      "wikipedia_slug": "Terskey_Ala-too"
+    },
+    {
+      "id": "mount-stanley-massif",
+      "name": "Mount Stanley Massif",
+      "parent_range_id": "rwenzori-mountains",
+      "continent_id": "africa",
+      "highest_peak_name": "Margherita Peak",
+      "highest_peak_m": 5109,
+      "length_km": 25,
+      "lat": 0.3858,
+      "lon": 29.8722,
+      "bbox_w": 29.8,
+      "bbox_s": 0.3,
+      "bbox_e": 30,
+      "bbox_n": 0.5,
+      "summary": "Central glaciated core of the Rwenzori Mountains straddling the Uganda–DR Congo border with Africa's third-highest summit.",
+      "geology_note": "Precambrian amphibolite and gneiss fault block thrust upward along Western Rift bounding faults.",
+      "highlights": "Margherita Peak (5,109 m), Elena Glacier, and giant Afro-alpine lobelia moorlands.",
+      "wikipedia_slug": "Mount_Stanley"
+    },
+    {
+      "id": "wrangell-mountains",
+      "name": "Wrangell Mountains",
+      "parent_range_id": "alaska-range",
+      "continent_id": "north-america",
+      "highest_peak_name": "Mount Blackburn",
+      "highest_peak_m": 4996,
+      "length_km": 160,
+      "lat": 61.7306,
+      "lon": -143.4031,
+      "bbox_w": -144.8,
+      "bbox_s": 61.2,
+      "bbox_e": -141.5,
+      "bbox_n": 62.5,
+      "summary": "Massive volcanic massif in eastern Alaska containing several of the largest shield and composite volcanoes in North America.",
+      "geology_note": "Constructed since the Miocene above the Wrangell subduction zone, draping older accreted Wrangellia oceanic plateau crust.",
+      "highlights": "Mount Blackburn (4,996 m), Mount Sanford (4,949 m), Mount Wrangell, and Kennecott Mines.",
+      "wikipedia_slug": "Wrangell_Mountains"
+    },
+    {
+      "id": "mont-blanc-massif",
+      "name": "Mont Blanc Massif",
+      "parent_range_id": "alps",
+      "continent_id": "europe",
+      "highest_peak_name": "Mont Blanc",
+      "highest_peak_m": 4806,
+      "length_km": 40,
+      "lat": 45.8326,
+      "lon": 6.8652,
+      "bbox_w": 6.6,
+      "bbox_s": 45.7,
+      "bbox_e": 7.2,
+      "bbox_n": 46.1,
+      "summary": "Granite crystalline massif straddling France, Italy, and Switzerland and crowned by the highest summit in Western Europe.",
+      "geology_note": "Variscan granite and gneiss basement thrust northwestward during Alpine compression and sculpted into aiguilles by Mer de Glace and Miage glaciers.",
+      "highlights": "Mont Blanc (4,806 m), Aiguille du Midi, Grandes Jorasses, and Mer de Glace.",
+      "wikipedia_slug": "Mont_Blanc_massif"
+    },
+    {
+      "id": "pennine-alps",
+      "name": "Pennine Alps",
+      "parent_range_id": "alps",
+      "continent_id": "europe",
+      "highest_peak_name": "Monte Rosa (Dufourspitze)",
+      "highest_peak_m": 4634,
+      "length_km": 110,
+      "lat": 45.9369,
+      "lon": 7.8669,
+      "bbox_w": 7.1,
+      "bbox_s": 45.7,
+      "bbox_e": 8.4,
+      "bbox_n": 46.3,
+      "summary": "High Alpine divide between Valais and Piedmont containing more 4,000-meter peaks than any other Alpine sub-range.",
+      "geology_note": "Stacked Penninic basement nappes and ophiolite sutures—including the Matterhorn's African-plate Dent Blanche klippe resting atop European crust.",
+      "highlights": "Dufourspitze (4,634 m), Matterhorn (4,478 m), Dom (4,545 m), and Zermatt.",
+      "wikipedia_slug": "Pennine_Alps"
+    },
+    {
+      "id": "simien-mountains",
+      "name": "Simien Mountains",
+      "parent_range_id": "ethiopian-highlands",
+      "continent_id": "africa",
+      "highest_peak_name": "Ras Dashen",
+      "highest_peak_m": 4550,
+      "length_km": 90,
+      "lat": 13.237,
+      "lon": 38.3725,
+      "bbox_w": 37.8,
+      "bbox_s": 13,
+      "bbox_e": 38.6,
+      "bbox_n": 13.5,
+      "summary": "Jagged basalt escarpment in northern Ethiopia carved into 1,500-meter abyssal gorges and flat-topped amba pinnacles.",
+      "geology_note": "Eroded Oligocene Trap Series flood basalts dissected by headward incision of tributaries of the Tekezé River.",
+      "highlights": "Ras Dashen (4,550 m), Jinbar Waterfall, Gelada baboon plateaus, and Simien Mountains National Park.",
+      "wikipedia_slug": "Simien_Mountains"
+    },
+    {
+      "id": "katun-range",
+      "name": "Katun Range",
+      "parent_range_id": "altai-mountains",
+      "continent_id": "asia",
+      "highest_peak_name": "Belukha Mountain",
+      "highest_peak_m": 4506,
+      "length_km": 150,
+      "lat": 49.8069,
+      "lon": 86.5894,
+      "bbox_w": 85.6,
+      "bbox_s": 49.5,
+      "bbox_e": 87.4,
+      "bbox_n": 50.3,
+      "summary": "Highest and most heavily glaciated sub-range of the Russian–Kazakh Altai around the headwaters of the Katun River.",
+      "geology_note": "Devonian–Carboniferous metamorphic schists and granite intrusions reactivated along strike-slip faults.",
+      "highlights": "Belukha Mountain (4,506 m), Akkem Lake, and Gebler Glacier.",
+      "wikipedia_slug": "Katun_Range"
+    },
+    {
+      "id": "whitney-eastern-crest",
+      "name": "Whitney & Southern Crest",
+      "parent_range_id": "sierra-nevada",
+      "continent_id": "north-america",
+      "highest_peak_name": "Mount Whitney",
+      "highest_peak_m": 4421,
+      "length_km": 110,
+      "lat": 36.5786,
+      "lon": -118.292,
+      "bbox_w": -118.8,
+      "bbox_s": 36,
+      "bbox_e": -118,
+      "bbox_n": 36.9,
+      "summary": "Highest section of the Sierra Nevada featuring sheer eastern granite escarpments dropping 3,300 meters into Owens Valley.",
+      "geology_note": "Whitney Intrusive Suite granites uplifted rapidly along the Sierra Nevada Frontal Fault.",
+      "highlights": "Mount Whitney (4,421 m), Mount Langley, Sequoia groves, and Alabama Hills.",
+      "wikipedia_slug": "Mount_Whitney"
+    },
+    {
+      "id": "sawatch-range",
+      "name": "Sawatch Range",
+      "parent_range_id": "rocky-mountains",
+      "continent_id": "north-america",
+      "highest_peak_name": "Mount Elbert",
+      "highest_peak_m": 4401,
+      "length_km": 130,
+      "lat": 39.1178,
+      "lon": -106.4454,
+      "bbox_w": -106.8,
+      "bbox_s": 38.4,
+      "bbox_e": -106.1,
+      "bbox_n": 39.6,
+      "summary": "High broad spine of central Colorado containing Mount Elbert and 15 of the state's 14,000-foot summits.",
+      "geology_note": "Broad Laramide anticline exposing Proterozoic gneisses and Tertiary quartz monzonite batholiths along the Rio Grande Rift margin.",
+      "highlights": "Mount Elbert (4,401 m), Mount Massive (4,398 m), Mount Harvard, and Independence Pass.",
+      "wikipedia_slug": "Sawatch_Range"
+    },
+    {
+      "id": "bale-mountains",
+      "name": "Bale Mountains",
+      "parent_range_id": "ethiopian-highlands",
+      "continent_id": "africa",
+      "highest_peak_name": "Tullu Dimtu",
+      "highest_peak_m": 4377,
+      "length_km": 110,
+      "lat": 6.8267,
+      "lon": 39.8186,
+      "bbox_w": 39.4,
+      "bbox_s": 6.4,
+      "bbox_e": 40.2,
+      "bbox_n": 7.2,
+      "summary": "High Afro-alpine volcanic plateau southeast of the Main Ethiopian Rift holding the largest tract of alpine moorland in Africa.",
+      "geology_note": "Pliocene–Pleistocene trachytic and basaltic lava domes rising above the Sanetti Plateau at over 4,000 meters.",
+      "highlights": "Tullu Dimtu (4,377 m), Sanetti Plateau, Harenna Cloud Forest, and Ethiopian wolf habitat.",
+      "wikipedia_slug": "Bale_Mountains"
+    },
+    {
+      "id": "tavan-bogd",
+      "name": "Tavan Bogd Massif",
+      "parent_range_id": "altai-mountains",
+      "continent_id": "asia",
+      "highest_peak_name": "Khüiten Peak",
+      "highest_peak_m": 4374,
+      "length_km": 60,
+      "lat": 49.1458,
+      "lon": 87.8192,
+      "bbox_w": 87.5,
+      "bbox_s": 48.8,
+      "bbox_e": 88.3,
+      "bbox_n": 49.4,
+      "summary": "Tri-border glacial massif where Mongolia, Russia, and China meet, feeding the 20-kilometer Potanin Glacier.",
+      "geology_note": "Paleozoic granite and gneiss dome supporting Mongolia's highest peak and largest valley glaciers.",
+      "highlights": "Khüiten Peak (4,374 m), Potanin Glacier, and Altai Tavan Bogd National Park.",
+      "wikipedia_slug": "Tavan_Bogd"
+    },
+    {
+      "id": "san-juan-mountains",
+      "name": "San Juan Mountains",
+      "parent_range_id": "rocky-mountains",
+      "continent_id": "north-america",
+      "highest_peak_name": "Uncompahgre Peak",
+      "highest_peak_m": 4365,
+      "length_km": 240,
+      "lat": 38.0717,
+      "lon": -107.4622,
+      "bbox_w": -108.3,
+      "bbox_s": 37.1,
+      "bbox_e": -106.3,
+      "bbox_n": 38.4,
+      "summary": "Rugged volcanic and glaciated sub-range in southwestern Colorado known for steep 14,000-foot peaks and historic mining towns.",
+      "geology_note": "Formed by massive Oligocene–Miocene ash-flow caldera eruptions followed by Pleistocene alpine glaciation.",
+      "highlights": "Uncompahgre Peak (4,365 m), Mount Sneffels (4,315 m), Silverton, and Million Dollar Highway.",
+      "wikipedia_slug": "San_Juan_Mountains"
+    },
+    {
+      "id": "front-range",
+      "name": "Front Range",
+      "parent_range_id": "rocky-mountains",
+      "continent_id": "north-america",
+      "highest_peak_name": "Grays Peak",
+      "highest_peak_m": 4352,
+      "length_km": 290,
+      "lat": 39.6339,
+      "lon": -105.8176,
+      "bbox_w": -106.1,
+      "bbox_s": 38.8,
+      "bbox_e": -105.1,
+      "bbox_n": 41.2,
+      "summary": "Easternmost wall of the Southern Rocky Mountains rising abruptly from Colorado's High Plains west of Denver and Boulder.",
+      "geology_note": "Precambrian granitic and metamorphic core uplifted during the Laramide orogeny and beveled by Tertiary erosion surfaces.",
+      "highlights": "Grays Peak (4,352 m), Longs Peak (4,346 m), Pikes Peak (4,302 m), and Rocky Mountain National Park.",
+      "wikipedia_slug": "Front_Range"
+    },
+    {
+      "id": "bernese-alps",
+      "name": "Bernese Alps",
+      "parent_range_id": "alps",
+      "continent_id": "europe",
+      "highest_peak_name": "Finsteraarhorn",
+      "highest_peak_m": 4274,
+      "length_km": 100,
+      "lat": 46.5372,
+      "lon": 8.1261,
+      "bbox_w": 7.1,
+      "bbox_s": 46.2,
+      "bbox_e": 8.6,
+      "bbox_n": 46.8,
+      "summary": "Glaciated Swiss Alpine range containing the Aletsch Glacier—the longest glacier in the Alps—and the Eiger–Mönch–Jungfrau wall.",
+      "geology_note": "Crystalline Aar Massif granite flanked by overturned Mesozoic limestone nappes forming sheer north-facing walls above Grindelwald and Lauterbrunnen.",
+      "highlights": "Finsteraarhorn (4,274 m), Jungfrau (4,158 m), Eiger North Face, and Aletsch Glacier.",
+      "wikipedia_slug": "Bernese_Alps"
+    },
+    {
+      "id": "queen-maud-mountains",
+      "name": "Queen Maud Mountains",
+      "parent_range_id": "transantarctic-mountains",
+      "continent_id": "antarctica",
+      "highest_peak_name": "Mount Kaplan",
+      "highest_peak_m": 4230,
+      "length_km": 450,
+      "lat": -85,
+      "lon": -174,
+      "bbox_w": -180,
+      "bbox_s": -86.2,
+      "bbox_e": -145,
+      "bbox_n": -83.5,
+      "summary": "Central Transantarctic sector overlooking the Ross Ice Shelf and traversed by the Shackleton and Axel Heiberg glaciers.",
+      "geology_note": "Rift-shoulder block of Beacon Supergroup sandstones intruded by Jurassic Ferrar Dolerite sills.",
+      "highlights": "Mount Kaplan (4,230 m), Axel Heiberg Glacier, and Amundsen's 1911 South Pole route.",
+      "wikipedia_slug": "Queen_Maud_Mountains"
+    },
+    {
+      "id": "teton-range",
+      "name": "Teton Range",
+      "parent_range_id": "rocky-mountains",
+      "continent_id": "north-america",
+      "highest_peak_name": "Grand Teton",
+      "highest_peak_m": 4199,
+      "length_km": 64,
+      "lat": 43.7412,
+      "lon": -110.8024,
+      "bbox_w": -111.1,
+      "bbox_s": 43.4,
+      "bbox_e": -110.5,
+      "bbox_n": 44.1,
+      "summary": "Abrupt fault-block sub-range rising 2,100 meters straight above Jackson Hole without foothills in northwestern Wyoming.",
+      "geology_note": "Young Archean gneiss block tilted upward along the active Teton Normal Fault over the past 9 million years and carved by valley glaciers.",
+      "highlights": "Grand Teton (4,199 m), Mount Moran, Jenny Lake, and Cascade Canyon.",
+      "wikipedia_slug": "Teton_Range"
+    },
+    {
+      "id": "high-atlas",
+      "name": "High Atlas",
+      "parent_range_id": "atlas-mountains",
+      "continent_id": "africa",
+      "highest_peak_name": "Toubkal",
+      "highest_peak_m": 4167,
+      "length_km": 750,
+      "lat": 31.0592,
+      "lon": -7.9158,
+      "bbox_w": -9.5,
+      "bbox_s": 30.5,
+      "bbox_e": -3.5,
+      "bbox_n": 32.5,
+      "summary": "Highest and longest sub-range of the Atlas Mountains, running southwest-to-northeast across central Morocco.",
+      "geology_note": "Inverted Mesozoic rift basin exposing Precambrian volcanic basement in the Toubkal massif alongside folded Jurassic limestones.",
+      "highlights": "Jebel Toubkal (4,167 m), Oukaïmeden, Todgha Gorge, and Dadès Valley.",
+      "wikipedia_slug": "High_Atlas"
+    },
+    {
+      "id": "royal-society-range",
+      "name": "Royal Society Range",
+      "parent_range_id": "transantarctic-mountains",
+      "continent_id": "antarctica",
+      "highest_peak_name": "Mount Lister",
+      "highest_peak_m": 4025,
+      "length_km": 100,
+      "lat": -78.0667,
+      "lon": 162.6833,
+      "bbox_w": 161.5,
+      "bbox_s": -78.5,
+      "bbox_e": 163.8,
+      "bbox_n": -77.5,
+      "summary": "Dramatic ice-sculpted escarpment rising west of McMurdo Sound and the McMurdo Dry Valleys in Victoria Land.",
+      "geology_note": "Granitic basement and Devonian–Triassic sedimentary strata uplifted along the western Ross Sea rift shoulder.",
+      "highlights": "Mount Lister (4,025 m), Ferrar Glacier, and proximity to McMurdo Dry Valleys.",
+      "wikipedia_slug": "Royal_Society_Range"
+    },
+    {
+      "id": "pacific-ranges",
+      "name": "Pacific Ranges",
+      "parent_range_id": "coast-mountains",
+      "continent_id": "north-america",
+      "highest_peak_name": "Mount Waddington",
+      "highest_peak_m": 4019,
+      "length_km": 300,
+      "lat": 51.3736,
+      "lon": -125.2636,
+      "bbox_w": -127,
+      "bbox_s": 49.3,
+      "bbox_e": -122,
+      "bbox_n": 52.3,
+      "summary": "Southernmost and highest sub-range of the Coast Mountains containing Mount Waddington and the Garibaldi volcanic belt.",
+      "geology_note": "High-relief granitic batholith capped by young Garibaldi arc volcanoes and drained by the Homathko and Fraser canyons.",
+      "highlights": "Mount Waddington (4,019 m), Mount Garibaldi, Monarch Icefield, and Whistler.",
+      "wikipedia_slug": "Pacific_Ranges"
+    },
+    {
+      "id": "yosemite-high-sierra",
+      "name": "High Sierra & Yosemite",
+      "parent_range_id": "sierra-nevada",
+      "continent_id": "north-america",
+      "highest_peak_name": "Mount Lyell",
+      "highest_peak_m": 3997,
+      "length_km": 140,
+      "lat": 37.7394,
+      "lon": -119.2714,
+      "bbox_w": -119.8,
+      "bbox_s": 37.1,
+      "bbox_e": -118.6,
+      "bbox_n": 38.2,
+      "summary": "Central granite heartland of the Sierra Nevada encompassing Yosemite Valley, Tuolumne Meadows, and the Ritter Range.",
+      "geology_note": "Cretaceous Cathedral Peak and Half Dome granodiorite plutons exfoliated by jointing and carved by Pleistocene ice sheets.",
+      "highlights": "Half Dome, El Capitan, Mount Lyell (3,997 m), and Yosemite Falls.",
+      "wikipedia_slug": "High_Sierra_(California)"
+    },
+    {
+      "id": "canadian-rockies",
+      "name": "Canadian Rockies",
+      "parent_range_id": "rocky-mountains",
+      "continent_id": "north-america",
+      "highest_peak_name": "Mount Robson",
+      "highest_peak_m": 3954,
+      "length_km": 1450,
+      "lat": 53.1106,
+      "lon": -119.1564,
+      "bbox_w": -126,
+      "bbox_s": 49,
+      "bbox_e": -114,
+      "bbox_n": 59,
+      "summary": "Glacially sculpted northern segment of the Rocky Mountains spanning Alberta and British Columbia from the US border to the Liard River.",
+      "geology_note": "Fold-and-thrust belt of Paleozoic–Mesozoic marine carbonates and shales stacked eastward along major decollement faults without large batholiths.",
+      "highlights": "Mount Robson (3,954 m), Lake Louise, Columbia Icefield, and Banff–Jasper parks.",
+      "wikipedia_slug": "Canadian_Rockies"
+    },
+    {
+      "id": "aoraki-mount-cook-range",
+      "name": "Aoraki / Mount Cook & Liebig Range",
+      "parent_range_id": "southern-alps",
+      "continent_id": "oceania",
+      "highest_peak_name": "Aoraki / Mount Cook",
+      "highest_peak_m": 3724,
+      "length_km": 80,
+      "lat": -43.595,
+      "lon": 170.1419,
+      "bbox_w": 169.8,
+      "bbox_s": -44,
+      "bbox_e": 170.6,
+      "bbox_n": -43.3,
+      "summary": "Central alpine core of New Zealand's Southern Alps hosting 19 peaks over 3,000 meters and the 27-kilometer Tasman Glacier.",
+      "geology_note": "Steeply tilted greywacke and semi-schist uplifted along the Alpine Fault at up to 10 mm/year and rapidly eroded by heavy Pacific precipitation.",
+      "highlights": "Aoraki / Mount Cook (3,724 m), Mount Tasman (3,497 m), and Tasman Glacier.",
+      "wikipedia_slug": "Aoraki_/_Mount_Cook"
+    },
+    {
+      "id": "maloti-mountains",
+      "name": "Maloti Mountains",
+      "parent_range_id": "drakensberg",
+      "continent_id": "africa",
+      "highest_peak_name": "Thabana Ntlenyana",
+      "highest_peak_m": 3482,
+      "length_km": 250,
+      "lat": -29.4683,
+      "lon": 29.2692,
+      "bbox_w": 27.8,
+      "bbox_s": -30.1,
+      "bbox_e": 29.4,
+      "bbox_n": -28.5,
+      "summary": "Highland plateau massif of Lesotho forming the western continuation of the Drakensberg escarpment and southern Africa's water tower.",
+      "geology_note": "Thick Jurassic Drakensberg Group basalt flows dissected by the Senqu (Orange) River headwaters.",
+      "highlights": "Thabana Ntlenyana (3,482 m), Sani Pass, and Maletsunyane Falls.",
+      "wikipedia_slug": "Maloti_Mountains"
+    },
+    {
+      "id": "northern-drakensberg",
+      "name": "Northern Drakensberg Amphitheatre",
+      "parent_range_id": "drakensberg",
+      "continent_id": "africa",
+      "highest_peak_name": "Mafadi",
+      "highest_peak_m": 3450,
+      "length_km": 110,
+      "lat": -28.7683,
+      "lon": 28.895,
+      "bbox_w": 28.6,
+      "bbox_s": -29.3,
+      "bbox_e": 29.5,
+      "bbox_n": -28.5,
+      "summary": "Dramatic basalt wall along the KwaZulu-Natal–Free State border crowned by the 5-kilometer Amphitheatre and Tugela Falls.",
+      "geology_note": "Horizontal Karoo basalt strata overlying Clarens sandstone cliffs, retreating by scarp erosion.",
+      "highlights": "The Amphitheatre, Tugela Falls, Mont-aux-Sources, and Cathedral Peak.",
+      "wikipedia_slug": "Drakensberg"
+    },
+    {
+      "id": "high-cascades-oregon",
+      "name": "Oregon High Cascades",
+      "parent_range_id": "cascade-range",
+      "continent_id": "north-america",
+      "highest_peak_name": "Mount Hood",
+      "highest_peak_m": 3429,
+      "length_km": 340,
+      "lat": 45.3735,
+      "lon": -121.6959,
+      "bbox_w": -122.5,
+      "bbox_s": 42.7,
+      "bbox_e": -121.4,
+      "bbox_n": 45.8,
+      "summary": "Chain of snow-capped Quaternary stratovolcanoes and basaltic shield volcanoes stretching from Crater Lake to the Columbia River.",
+      "geology_note": "Young arc volcanism along a north–south graben system erupted above older Miocene Western Cascade lava piles.",
+      "highlights": "Mount Hood (3,429 m), Three Sisters, Mount Jefferson, and Crater Lake.",
+      "wikipedia_slug": "High_Cascades"
+    },
+    {
+      "id": "fitz-roy-massif",
+      "name": "Fitz Roy Massif",
+      "parent_range_id": "patagonian-andes",
+      "continent_id": "south-america",
+      "highest_peak_name": "Monte Fitz Roy",
+      "highest_peak_m": 3405,
+      "length_km": 40,
+      "lat": -49.2714,
+      "lon": -73.0432,
+      "bbox_w": -73.3,
+      "bbox_s": -49.5,
+      "bbox_e": -72.8,
+      "bbox_n": -49.1,
+      "summary": "Shear granite needle group rising above the Southern Patagonian Ice Field near El Chaltén, Argentina.",
+      "geology_note": "Miocene granodiorite pluton thrust upward through Jurassic volcanic and marine rocks and polished by relentless westerly storms.",
+      "highlights": "Monte Fitz Roy (3,405 m), Cerro Torre (3,128 m), and Laguna de los Tres.",
+      "wikipedia_slug": "Fitz_Roy"
+    },
+    {
+      "id": "maladeta-massif",
+      "name": "Maladeta Massif",
+      "parent_range_id": "pyrenees",
+      "continent_id": "europe",
+      "highest_peak_name": "Aneto",
+      "highest_peak_m": 3404,
+      "length_km": 25,
+      "lat": 42.6317,
+      "lon": 0.6567,
+      "bbox_w": 0.5,
+      "bbox_s": 42.5,
+      "bbox_e": 0.8,
+      "bbox_n": 42.7,
+      "summary": "Highest granite massif of the Pyrenees in northeastern Aragon, Spain, preserving the range's largest remaining glaciers.",
+      "geology_note": "Variscan granodiorite pluton intruded into Paleozoic slates and limestones along the Pyrenean Axial Zone.",
+      "highlights": "Pico de Aneto (3,404 m), Posets-Maladeta Natural Park, and Aneto Glacier.",
+      "wikipedia_slug": "Maladeta"
+    },
+    {
+      "id": "monte-perdido-massif",
+      "name": "Monte Perdido Massif",
+      "parent_range_id": "pyrenees",
+      "continent_id": "europe",
+      "highest_peak_name": "Monte Perdido",
+      "highest_peak_m": 3355,
+      "length_km": 30,
+      "lat": 42.6744,
+      "lon": 0.0339,
+      "bbox_w": -0.2,
+      "bbox_s": 42.5,
+      "bbox_e": 0.2,
+      "bbox_n": 42.8,
+      "summary": "UNESCO-listed limestone massif straddling the Spain–France border above Ordesa Canyon and the Cirque de Gavarnie.",
+      "geology_note": "Stacked Paleocene–Cretaceous marine limestone thrust sheets carved into monumental stepped glacial cirques and canyons.",
+      "highlights": "Monte Perdido (3,355 m), Ordesa Valley, and Cirque de Gavarnie.",
+      "wikipedia_slug": "Monte_Perdido"
+    },
+    {
+      "id": "marmolada-group",
+      "name": "Marmolada Group",
+      "parent_range_id": "dolomites",
+      "continent_id": "europe",
+      "highest_peak_name": "Punta Penia",
+      "highest_peak_m": 3343,
+      "length_km": 18,
+      "lat": 46.4342,
+      "lon": 11.8506,
+      "bbox_w": 11.7,
+      "bbox_s": 46.3,
+      "bbox_e": 12,
+      "bbox_n": 46.5,
+      "summary": "Highest massif of the Dolomites on the Trentino–Veneto border and home to the range's only major glacier.",
+      "geology_note": "Massive Middle Triassic carbonate reef platform (Marmolada Limestone) faulted upward with volcanic tuffs along its southern wall.",
+      "highlights": "Punta Penia (3,343 m), Marmolada Glacier, and Passo Fedaia.",
+      "wikipedia_slug": "Marmolada"
+    },
+    {
+      "id": "middle-atlas",
+      "name": "Middle Atlas",
+      "parent_range_id": "atlas-mountains",
+      "continent_id": "africa",
+      "highest_peak_name": "Jbel Bou Naceur",
+      "highest_peak_m": 3340,
+      "length_km": 350,
+      "lat": 33.5667,
+      "lon": -3.8833,
+      "bbox_w": -5.8,
+      "bbox_s": 32.4,
+      "bbox_e": -3.4,
+      "bbox_n": 34.2,
+      "summary": "Forested limestone and volcanic plateau in northern Morocco famous for Atlas cedar groves and Barbary macaques.",
+      "geology_note": "Folded Jurassic dolomite plateaus dotted with Quaternary basaltic maar lakes and cinder cones.",
+      "highlights": "Jbel Bou Naceur (3,340 m), Ifrane cedar forests, and Aguelmame Sidi Ali.",
+      "wikipedia_slug": "Middle_Atlas"
+    },
+    {
+      "id": "north-cascades",
+      "name": "North Cascades",
+      "parent_range_id": "cascade-range",
+      "continent_id": "north-america",
+      "highest_peak_name": "Mount Baker",
+      "highest_peak_m": 3286,
+      "length_km": 180,
+      "lat": 48.7768,
+      "lon": -121.8145,
+      "bbox_w": -122.4,
+      "bbox_s": 47.8,
+      "bbox_e": -120.2,
+      "bbox_n": 49.3,
+      "summary": "Intensely glaciated alpine sub-range of northern Washington holding over 300 glaciers alongside two major stratovolcanoes.",
+      "geology_note": "Accreted Mesozoic metamorphic and plutonic terranes intruded by Quaternary volcanic centers such as Mount Baker and Glacier Peak.",
+      "highlights": "Mount Baker (3,286 m), Mount Shuksan, Forbidden Peak, and North Cascades National Park.",
+      "wikipedia_slug": "North_Cascades"
+    },
+    {
+      "id": "sella-group",
+      "name": "Sella Group",
+      "parent_range_id": "dolomites",
+      "continent_id": "europe",
+      "highest_peak_name": "Piz Boè",
+      "highest_peak_m": 3152,
+      "length_km": 12,
+      "lat": 46.5089,
+      "lon": 11.8281,
+      "bbox_w": 11.7,
+      "bbox_s": 46.4,
+      "bbox_e": 11.9,
+      "bbox_n": 46.6,
+      "summary": "Distinctive flat-topped fortress-like Dolomite massif encircled by the four passes of the Sella Ronda.",
+      "geology_note": "Tabular Dolomia Principale carbonate platform perched atop softer Raibl marls and volcaniclastics, creating terraced vertical walls.",
+      "highlights": "Piz Boè (3,152 m), Passo Pordoi, Passo Gardena, and Val Gardena.",
+      "wikipedia_slug": "Sella_group"
+    },
+    {
+      "id": "san-lorenzo-ridge",
+      "name": "San Lorenzo Ridge",
+      "parent_range_id": "sierra-nevada-de-santa-marta",
+      "continent_id": "south-america",
+      "highest_peak_name": "Cerro Kennedy",
+      "highest_peak_m": 3100,
+      "length_km": 35,
+      "lat": 11.1083,
+      "lon": -74.0519,
+      "bbox_w": -74.2,
+      "bbox_s": 10.9,
+      "bbox_e": -73.8,
+      "bbox_n": 11.2,
+      "summary": "Cloud-forested northwestern spur of the Sierra Nevada de Santa Marta rising straight above Santa Marta's Caribbean coast.",
+      "geology_note": "Cretaceous–Paleogene granitoids and metamorphic schists hosting extreme endemism due to Pleistocene isolation.",
+      "highlights": "Cerro Kennedy viewpoint, El Dorado Bird Reserve, and Minca cloud forest.",
+      "wikipedia_slug": "Sierra_Nevada_de_Santa_Marta"
+    },
+    {
+      "id": "stikine-icecap",
+      "name": "Boundary Ranges & Stikine Icecap",
+      "parent_range_id": "coast-mountains",
+      "continent_id": "north-america",
+      "highest_peak_name": "Mount Ratz",
+      "highest_peak_m": 3090,
+      "length_km": 500,
+      "lat": 57.3928,
+      "lon": -132.3033,
+      "bbox_w": -135.5,
+      "bbox_s": 55.5,
+      "bbox_e": -130,
+      "bbox_n": 59.5,
+      "summary": "Northern Coast Mountains sub-range spanning the Alaska–British Columbia border with vast tidewater glaciers.",
+      "geology_note": "Coast Plutonic Complex granodiorites incised by deep glacial fjords including Tracy Arm and the Stikine River canyon.",
+      "highlights": "Mount Ratz (3,090 m), Devils Thumb, Stikine Icecap, and Glacier Bay frontier.",
+      "wikipedia_slug": "Boundary_Ranges"
+    },
+    {
+      "id": "cordillera-paine",
+      "name": "Cordillera Paine",
+      "parent_range_id": "patagonian-andes",
+      "continent_id": "south-america",
+      "highest_peak_name": "Cerro Paine Grande",
+      "highest_peak_m": 2884,
+      "length_km": 35,
+      "lat": -50.9469,
+      "lon": -73.0956,
+      "bbox_w": -73.3,
+      "bbox_s": -51.2,
+      "bbox_e": -72.8,
+      "bbox_n": -50.8,
+      "summary": "Iconic granite-and-sediment massif in Chilean Patagonia celebrated for the Cuernos and Torres del Paine spires.",
+      "geology_note": "A 12-million-year-old Miocene granitic laccolith intruded into dark Cretaceous flysch sedimentary caps and carved by Patagonian glaciers.",
+      "highlights": "Torres del Paine, Cuernos del Paine, Grey Glacier, and French Valley.",
+      "wikipedia_slug": "Cordillera_Paine"
+    },
+    {
+      "id": "julian-alps",
+      "name": "Julian Alps",
+      "parent_range_id": "alps",
+      "continent_id": "europe",
+      "highest_peak_name": "Triglav",
+      "highest_peak_m": 2864,
+      "length_km": 100,
+      "lat": 46.3789,
+      "lon": 13.8367,
+      "bbox_w": 13.4,
+      "bbox_s": 46.1,
+      "bbox_e": 14.2,
+      "bbox_n": 46.6,
+      "summary": "Southeastern limestone sub-range of the Alps spanning Slovenia and northeastern Italy around the Soča and Sava headwaters.",
+      "geology_note": "Thick Triassic Dachstein dolomites and karstified limestones uplifted along South Alpine thrust faults.",
+      "highlights": "Triglav (2,864 m), Lake Bohinj, Vršič Pass, and Soča Valley.",
+      "wikipedia_slug": "Julian_Alps"
+    },
+    {
+      "id": "high-tatras",
+      "name": "High Tatras",
+      "parent_range_id": "carpathians",
+      "continent_id": "europe",
+      "highest_peak_name": "Gerlachovský štít",
+      "highest_peak_m": 2655,
+      "length_km": 26,
+      "lat": 49.1642,
+      "lon": 20.1342,
+      "bbox_w": 19.8,
+      "bbox_s": 49.1,
+      "bbox_e": 20.4,
+      "bbox_n": 49.3,
+      "summary": "Compact alpine granite sub-range on the Slovakia–Poland border containing the highest summits of the entire Carpathian arc.",
+      "geology_note": "Variscan granitoid core uplifted along the Sub-Tatric Fault and sculpted by Pleistocene valley glaciers into sharp horns and tarn lakes.",
+      "highlights": "Gerlachovský štít (2,655 m), Rysy (2,499 m), Morskie Oko, and Štrbské Pleso.",
+      "wikipedia_slug": "High_Tatras"
+    },
+    {
+      "id": "fagaras-mountains",
+      "name": "Făgăraș Mountains",
+      "parent_range_id": "carpathians",
+      "continent_id": "europe",
+      "highest_peak_name": "Moldoveanu Peak",
+      "highest_peak_m": 2544,
+      "length_km": 70,
+      "lat": 45.5994,
+      "lon": 24.7364,
+      "bbox_w": 24.2,
+      "bbox_s": 45.4,
+      "bbox_e": 25.3,
+      "bbox_n": 45.8,
+      "summary": "Highest sub-range of the Southern Carpathians (Transylvanian Alps) in Romania, crossed by the Transfăgărășan alpine highway.",
+      "geology_note": "Precambrian–Paleozoic crystalline schists and gneisses forming a continuous 70-km east–west alpine ridge with glacial cirques.",
+      "highlights": "Moldoveanu Peak (2,544 m), Bâlea Lake, and Transfăgărășan highway.",
+      "wikipedia_slug": "F%C4%83g%C4%83ra%C8%99_Mountains"
+    },
+    {
+      "id": "jotunheimen",
+      "name": "Jotunheimen",
+      "parent_range_id": "scandinavian-mountains",
+      "continent_id": "europe",
+      "highest_peak_name": "Galdhøpiggen",
+      "highest_peak_m": 2469,
+      "length_km": 80,
+      "lat": 61.6365,
+      "lon": 8.3125,
+      "bbox_w": 7.8,
+      "bbox_s": 61.2,
+      "bbox_e": 9,
+      "bbox_n": 61.9,
+      "summary": "Highest mountain sub-range in Northern Europe, filling central-southern Norway with over 250 peaks above 1,900 meters.",
+      "geology_note": "Caledonian Jotun Nappe of dense gabbro, anorthosite, and pyroxene granulite thrust southeastward over Baltic basement.",
+      "highlights": "Galdhøpiggen (2,469 m), Glittertind (2,465 m), Besseggen Ridge, and Lake Gjende.",
+      "wikipedia_slug": "Jotunheimen"
+    },
+    {
+      "id": "arthur-pass-range",
+      "name": "Arthur's Pass & Craigieburn Range",
+      "parent_range_id": "southern-alps",
+      "continent_id": "oceania",
+      "highest_peak_name": "Mount Murchison",
+      "highest_peak_m": 2408,
+      "length_km": 75,
+      "lat": -42.9436,
+      "lon": 171.5667,
+      "bbox_w": 171.1,
+      "bbox_s": -43.3,
+      "bbox_e": 172,
+      "bbox_n": -42.6,
+      "summary": "Central-northern crossing of the Southern Alps linking Canterbury's braided rivers with the West Coast rainforests.",
+      "geology_note": "Deformed Torlesse greywacke ridges carved into glacial U-valleys and scree slopes across the Main Divide.",
+      "highlights": "Mount Murchison (2,408 m), Otira Gorge Viaduct, and Arthur's Pass National Park.",
+      "wikipedia_slug": "Arthur%27s_Pass"
+    },
+    {
+      "id": "snowy-mountains",
+      "name": "Snowy Mountains",
+      "parent_range_id": "great-dividing-range",
+      "continent_id": "oceania",
+      "highest_peak_name": "Mount Kosciuszko",
+      "highest_peak_m": 2228,
+      "length_km": 160,
+      "lat": -36.4561,
+      "lon": 148.2636,
+      "bbox_w": 147.8,
+      "bbox_s": -36.9,
+      "bbox_e": 149,
+      "bbox_n": -35.6,
+      "summary": "Highest sub-range in Australia, forming an alpine granite plateau in southern New South Wales with winter snowfields.",
+      "geology_note": "Silurian–Devonian granite batholiths and Ordovician metasediments uplifted as a broad horst during the Cenozoic.",
+      "highlights": "Mount Kosciuszko (2,228 m), Blue Lake glacial cirque, and Snowy Hydro scheme.",
+      "wikipedia_slug": "Snowy_Mountains"
+    },
+    {
+      "id": "kebnekaise-massif",
+      "name": "Kebnekaise & Sarek Massif",
+      "parent_range_id": "scandinavian-mountains",
+      "continent_id": "europe",
+      "highest_peak_name": "Kebnekaise",
+      "highest_peak_m": 2096,
+      "length_km": 120,
+      "lat": 67.9006,
+      "lon": 18.5167,
+      "bbox_w": 17.3,
+      "bbox_s": 67.1,
+      "bbox_e": 19,
+      "bbox_n": 68.2,
+      "summary": "Arctic sub-range in Swedish Lapland holding Sweden's highest summit and Europe's largest intact alpine wilderness (Sarek).",
+      "geology_note": "Seve–Köli Caledonian nappe thrust sheets of amphibolite and schist dissected by deep glacial troughs and active Arctic glaciers.",
+      "highlights": "Kebnekaise (2,096 m), Sarektjåkkå, Kungsleden Trail, and Rapadalen Valley.",
+      "wikipedia_slug": "Kebnekaise"
+    },
+    {
+      "id": "blue-ridge-mountains",
+      "name": "Blue Ridge Mountains",
+      "parent_range_id": "appalachian-mountains",
+      "continent_id": "north-america",
+      "highest_peak_name": "Mount Mitchell",
+      "highest_peak_m": 2037,
+      "length_km": 990,
+      "lat": 35.7649,
+      "lon": -82.2651,
+      "bbox_w": -84.4,
+      "bbox_s": 34.5,
+      "bbox_e": -77.4,
+      "bbox_n": 40,
+      "summary": "Easternmost crystalline rampart of the Appalachians running from Georgia to Pennsylvania and holding the range's highest summits.",
+      "geology_note": "Grenville-age Proterozoic gneisses and granites thrust westward over Paleozoic valley-and-ridge strata along the Blue Ridge Thrust.",
+      "highlights": "Mount Mitchell (2,037 m), Great Smoky Mountains, Shenandoah National Park, and Blue Ridge Parkway.",
+      "wikipedia_slug": "Blue_Ridge_Mountains"
+    },
+    {
+      "id": "white-mountains-nh",
+      "name": "White Mountains",
+      "parent_range_id": "appalachian-mountains",
+      "continent_id": "north-america",
+      "highest_peak_name": "Mount Washington",
+      "highest_peak_m": 1917,
+      "length_km": 140,
+      "lat": 44.2706,
+      "lon": -71.3033,
+      "bbox_w": -71.9,
+      "bbox_s": 43.8,
+      "bbox_e": -70.9,
+      "bbox_n": 44.7,
+      "summary": "Glacially carved granite-and-schist sub-range in New Hampshire and Maine renowned for the Presidential Range and extreme subarctic weather.",
+      "geology_note": "Devonian metamorphic schists and Mesozoic White Mountain magma series granites sculpted by continental ice and alpine cirques.",
+      "highlights": "Mount Washington (1,917 m), Franconia Notch, Tuckerman Ravine, and Kancamagus Highway.",
+      "wikipedia_slug": "White_Mountains_(New_Hampshire)"
+    },
+    {
+      "id": "nether-polar-urals",
+      "name": "Subpolar Urals",
+      "parent_range_id": "ural-mountains",
+      "continent_id": "europe",
+      "highest_peak_name": "Mount Narodnaya",
+      "highest_peak_m": 1895,
+      "length_km": 230,
+      "lat": 65.035,
+      "lon": 60.1125,
+      "bbox_w": 58.8,
+      "bbox_s": 63.8,
+      "bbox_e": 62,
+      "bbox_n": 65.8,
+      "summary": "Highest and most alpine sector of the Ural Mountains, straddling the Europe–Asia divide near the Arctic Circle.",
+      "geology_note": "Deformed Riphean–Paleozoic quartzites and crystalline schists preserving cirque glaciers despite modest elevation.",
+      "highlights": "Mount Narodnaya (1,895 m), Mount Manaraga, and Yugyd Va National Park.",
+      "wikipedia_slug": "Subpolar_Urals"
+    },
+    {
+      "id": "southern-urals",
+      "name": "Southern Urals",
+      "parent_range_id": "ural-mountains",
+      "continent_id": "asia",
+      "highest_peak_name": "Mount Yamantau",
+      "highest_peak_m": 1640,
+      "length_km": 550,
+      "lat": 54.255,
+      "lon": 58.1019,
+      "bbox_w": 56.5,
+      "bbox_s": 51,
+      "bbox_e": 60.5,
+      "bbox_n": 56,
+      "summary": "Broadest forested and karstified sector of the Ural Mountains across Bashkortostan and Chelyabinsk Oblast.",
+      "geology_note": "Parallel folded Paleozoic ridges of quartzite and limestone hosting Shulgan-Tash (Kapova) karst caves.",
+      "highlights": "Mount Yamantau (1,640 m), Taganay National Park, and Bashkiria karst.",
+      "wikipedia_slug": "Southern_Urals"
+    },
+    {
+      "id": "blue-mountains-nsw",
+      "name": "Blue Mountains",
+      "parent_range_id": "great-dividing-range",
+      "continent_id": "oceania",
+      "highest_peak_name": "Mount Werong",
+      "highest_peak_m": 1215,
+      "length_km": 95,
+      "lat": -33.715,
+      "lon": 150.3119,
+      "bbox_w": 149.8,
+      "bbox_s": -34.2,
+      "bbox_e": 150.7,
+      "bbox_n": -33.2,
+      "summary": "Sandstone plateau escarpment west of Sydney famed for eucalyptus-oil blue haze, slot canyons, and sheer cliff amphitheaters.",
+      "geology_note": "Triassic Hawkesbury and Narrabeen sandstone strata incised by the Grose and Coxs rivers after Cenozoic uplift.",
+      "highlights": "Three Sisters, Jamison Valley, Jenolan Caves, and Katoomba.",
+      "wikipedia_slug": "Blue_Mountains_(New_South_Wales)"
     }
   ]
 }

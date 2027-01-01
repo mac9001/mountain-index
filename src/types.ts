@@ -47,6 +47,26 @@ export interface RangeCrosslink {
   relation_note: string;
 }
 
+export interface Subrange {
+  id: string;
+  name: string;
+  parent_range_id: string;
+  continent_id: string;
+  highest_peak_name: string;
+  highest_peak_m: number;
+  length_km: number;
+  lat: number;
+  lon: number;
+  bbox_w: number;
+  bbox_s: number;
+  bbox_e: number;
+  bbox_n: number;
+  summary: string;
+  geology_note: string;
+  highlights: string;
+  wikipedia_slug: string;
+}
+
 export interface MountainRange {
   rank: number;
   id: string;
@@ -73,12 +93,14 @@ export interface MountainRange {
   countries: RangeCountryRef[];
   peaks: RangePeak[];
   crosslinks: RangeCrosslink[];
+  subrange_ids: string[];
 }
 
 export interface MountainsDataset {
   generatedAt: string;
   counts: {
     ranges: number;
+    subranges: number;
     continents: number;
     origins: number;
     countries: number;
@@ -89,4 +111,5 @@ export interface MountainsDataset {
   origins: Origin[];
   countries: Country[];
   ranges: MountainRange[];
+  subranges: Subrange[];
 }

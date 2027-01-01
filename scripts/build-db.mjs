@@ -105,9 +105,28 @@ CREATE TABLE range_crosslinks (
   relation_note TEXT NOT NULL,
   PRIMARY KEY (range_id, target_site, target_slug)
 );
+CREATE TABLE subranges (
+  id TEXT PRIMARY KEY,
+  name TEXT NOT NULL,
+  parent_range_id TEXT NOT NULL REFERENCES ranges(id),
+  continent_id TEXT NOT NULL REFERENCES continents(id),
+  highest_peak_name TEXT NOT NULL,
+  highest_peak_m INTEGER NOT NULL CHECK (highest_peak_m > 0),
+  length_km INTEGER NOT NULL CHECK (length_km > 0),
+  lat REAL NOT NULL CHECK (lat BETWEEN -90 AND 90),
+  lon REAL NOT NULL CHECK (lon BETWEEN -180 AND 180),
+  bbox_w REAL NOT NULL,
+  bbox_s REAL NOT NULL,
+  bbox_e REAL NOT NULL,
+  bbox_n REAL NOT NULL,
+  summary TEXT NOT NULL,
+  geology_note TEXT NOT NULL,
+  highlights TEXT NOT NULL,
+  wikipedia_slug TEXT NOT NULL
+);
 `);
 
-const tables = ['continents', 'origins', 'countries', 'ranges', 'range_countries', 'range_peaks', 'range_crosslinks'];
+const tables = ['continents', 'origins', 'countries', 'ranges', 'range_countries', 'range_peaks', 'range_crosslinks', 'subranges'];
 db.exec('BEGIN');
 for (const table of tables) {
   const rows = seed(table);
@@ -133,6 +152,7 @@ const rangeRows = all('SELECT * FROM ranges ORDER BY rank');
 const rcRows = all('SELECT * FROM range_countries');
 const peakRows = all('SELECT * FROM range_peaks ORDER BY range_id, rank_in_range');
 const crossRows = all('SELECT * FROM range_crosslinks ORDER BY range_id, target_site, target_name');
+const subrangeRows = all('SELECT * FROM subranges ORDER BY highest_peak_m DESC, name ASC');
 
 const byElev = [...rangeRows].sort((a, b) => b.highest_peak_m - a.highest_peak_m || a.rank - b.rank);
 const elevRank = new Map(byElev.map((r, i) => [r.id, i + 1]));
@@ -174,6 +194,7 @@ const ranges = rangeRows.map((r) => {
     })),
     peaks,
     crosslinks,
+    subrange_ids: subrangeRows.filter((s) => s.parent_range_id === r.id).map((s) => s.id),
   };
 });
 
@@ -181,6 +202,7 @@ const dataset = {
   generatedAt: new Date().toISOString(),
   counts: {
     ranges: ranges.length,
+    subranges: subrangeRows.length,
     continents: continents.length,
     origins: origins.length,
     countries: countries.length,
@@ -191,6 +213,7 @@ const dataset = {
   origins,
   countries,
   ranges,
+  subranges: subrangeRows,
 };
 
 mkdirSync(`${root}src/data`, { recursive: true });

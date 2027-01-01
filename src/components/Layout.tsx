@@ -18,6 +18,7 @@ export function Layout({ children }: { children: ReactNode }) {
           <nav className="nav-links" aria-label="Primary navigation">
             <NavLink to="/" end>Atlas</NavLink>
             <NavLink to="/ranges/">Ranges</NavLink>
+            <NavLink to="/subranges/">Sub-Ranges</NavLink>
             <NavLink to="/compare/">Compare</NavLink>
             <NavLink to="/about/">About</NavLink>
           </nav>
